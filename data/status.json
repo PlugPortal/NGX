@@ -1,21 +1,25 @@
 {
- "run_at": "2026-11-28T02:56:30+01:00",
+ "run_at": "2026-12-01T09:56:58+01:00",
  "steps": {
   "disclosures": {
    "backfilled_tickers": 0,
-   "new": 7,
+   "new": 11,
    "new_ids": [
-    "3",
-    "48448",
-    "48459",
-    "48460",
-    "48457",
-    "48456",
-    "48455"
+    "48472",
+    "48471",
+    "48470",
+    "48469",
+    "195",
+    "48465",
+    "48468",
+    "48466",
+    "48461",
+    "48463",
+    "48462"
    ],
    "ok": true,
-   "seconds": 0.3,
-   "total": 451
+   "seconds": 0.2,
+   "total": 462
   },
   "fundamentals": {
    "missing": [
@@ -44,30 +48,30 @@
    ],
    "ok": true,
    "rows": 119,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   "fx": {
    "ok": true,
    "rates": {
-    "CNY/NGN": "₦205.47",
-    "EUR/NGN": "₦1497.09",
-    "GBP/NGN": "₦1793.41",
-    "USD/NGN": "₦1367.45"
+    "CNY/NGN": "₦207.63",
+    "EUR/NGN": "₦1504.36",
+    "GBP/NGN": "₦1801.06",
+    "USD/NGN": "₦1381.29"
    },
    "rows": 1,
    "seconds": 0.1
   },
   "market_wrap": {
-   "note": "No market wrap published yet for 2026-11-28",
    "ok": true,
-   "rows": 0,
-   "seconds": 1.1
+   "rows": 1,
+   "seconds": 0.7,
+   "source": "https://koboterminal.com/ngx-market-wrap/2026-12-01"
   },
   "prices": {
    "missing": [],
    "ok": true,
    "rows": 141,
-   "seconds": 3.1
+   "seconds": 0.3
   },
   "profiles": {
    "due": 0,
@@ -78,7 +82,7 @@
   },
   "results": {
    "ok": true,
-   "rows": 74,
+   "rows": 76,
    "seconds": 0.0
   },
   "swing_screen": {
