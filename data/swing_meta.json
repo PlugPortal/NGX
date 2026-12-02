@@ -1,9 +1,8 @@
 {
- "run_at": "2026-12-01T08:57:00",
+ "run_at": "2026-12-02T15:36:16",
  "candidates": [
   "NGXGROUP",
-  "HONYFLOUR",
-  "WEMABANK"
+  "HONYFLOUR"
  ],
  "criteria": {
   "min_price": 2.0,

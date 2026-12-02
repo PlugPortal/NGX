@@ -4299,6 +4299,56 @@
   "ticker": "CUTIX",
   "title": "CUTIX PLC.- QUARTER 2 - FINANCIAL STATEMENT FOR 2027"
  },
+ "48474": {
+  "category": "Corporate Action",
+  "date": "2026-12-01",
+  "first_seen": "2026-12-02T16:36:15+01:00",
+  "id": "48474",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48474_AIRTEL_AFRICA_PLC-TOTAL_VOTING_RIGHTS_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Airtel Africa plc announced its total voting rights and capital as of 30 November 2026, in compliance with FCA rules.\n* The company’s issued share capital consisted of 3,618,332,218 ordinary shares of USD 0.50 each.\n* The total number of voting rights available as a denominator for shareholders is 3,610,545,540.\n* The difference of 7,786,678 shares reflects 6,136,678 shares held in Treasury and 1,650,000 unsettled share purchases pending cancellation under the ongoing share buyback programme.",
+  "ticker": "AIRTELAFRI",
+  "title": "AIRTEL AFRICA PLC-TOTAL VOTING RIGHTS ANNOUNCEMENT"
+ },
+ "48475": {
+  "category": "Corporate Action",
+  "date": "2026-12-02",
+  "first_seen": "2026-12-02T16:36:15+01:00",
+  "id": "48475",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48475_GUARANTY_TRUST_HOLDING_COMPANY_PLC-TOTAL_VOTING_RIGHTS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Guaranty Trust Holding Company plc (GTCO) announced its total voting rights and issued ordinary share capital as of November 30, 2026, in compliance with FCA Disclosure and Transparency Rule 5.6.1R.\n* The company's issued ordinary share capital comprises 36,550,229,514 Ordinary Shares with a par value of 0.001p each.\n* Each Ordinary Share entitles the holder to one vote per share.\n* Shareholders can use this total figure of 36,550,229,514 shares as the denominator for calculations to determine if they need to notify changes in their interest under FCA rules.",
+  "ticker": "GTCO",
+  "title": "GUARANTY TRUST HOLDING COMPANY PLC-TOTAL VOTING RIGHTS"
+ },
+ "48476": {
+  "category": "AGM Notice",
+  "date": "2026-12-01",
+  "first_seen": "2026-12-02T16:36:15+01:00",
+  "id": "48476",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48476_SOVEREIGN_TRUST_INSURANCE_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_DECEMBER_2026.pdf",
+  "summary": "* Sovereign Trust Insurance PLC will hold its 31st Annual General Meeting on Friday, December 18, 2026, at 11:00 a.m. at the Victoria Crown Plaza Hotel in Lagos, with options for virtual attendance.\n* Shareholders will vote on ordinary and special business items, including the laying of the 2025 Audited Financial Statements, various director appointments, and an amendment to Article 49 of the Articles of Association.\n* The board proposed setting the Directors' fees for the year ending December 31, 2026, at =N=10,500,000.\n* The company announced that the Register of Members will be closed on November 25, 2026, ahead of the meeting.",
+  "ticker": "SOVRENINS",
+  "title": "SOVEREIGN TRUST INSURANCE PLC- NOTICES OF ANNUAL GENERAL MEETING (AGM) -"
+ },
+ "48478": {
+  "category": "Board Meeting",
+  "date": "2026-12-02",
+  "first_seen": "2026-12-02T16:36:15+01:00",
+  "id": "48478",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48478_MCNICHOLS_CONSOLIDATED_PLC-_NOTICES_OF_COMPLETION_BOARD_MEETING_(CBM)_-__COMPLETION_BOARD_MEETING_(CBM)_DECEMBER_2026.pdf",
+  "summary": "* McNichols Consolidated Plc has scheduled a Completion Board Meeting/Signing Ceremony for the execution of its Rights Issue and Public Offer documents.\n* The meeting is set to take place on Thursday, 3 December 2026, at 2:00 p.m.\n* The venue for the meeting is Enugu Hall, NECA House, Hakeem Balogun Street, Alausa, Ikeja, Lagos State.\n* The meeting is convened to facilitate the execution of relevant documents in connection with the company's proposed capital-raising exercise.",
+  "ticker": "MCNICHOLS",
+  "title": "MCNICHOLS CONSOLIDATED PLC- NOTICES OF COMPLETION BOARD MEETING (CBM) -"
+ },
+ "48479": {
+  "category": "Corporate Action",
+  "date": "2026-12-02",
+  "first_seen": "2026-12-02T16:36:15+01:00",
+  "id": "48479",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48479_OANDO_PLC-OANDO_PRESS_RELEASE__CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Oando PLC announced the final terms of its ₦203.8 billion rights issue, offering up to 4,076,185,240 new ordinary shares at ₦50.00 each on the basis of one new share for every two existing shares.\n* The gross proceeds will be applied toward working capital, capital expenditure on OMLs 60 to 63, debt repayment, and settlement of intra-group funding obligations.\n* Qualifying shareholders on the South African register will pay R0.632487 per Rights Share, based on an exchange rate of ₦79.0530 to R1.00.",
+  "ticker": "OANDO",
+  "title": "OANDO PLC-OANDO PRESS RELEASE"
+ },
  "61": {
   "category": "Director Dealing",
   "date": "2026-11-25",
