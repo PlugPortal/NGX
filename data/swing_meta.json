@@ -1,8 +1,8 @@
 {
- "run_at": "2026-12-02T15:36:16",
+ "run_at": "2026-12-03T20:13:48",
  "candidates": [
-  "NGXGROUP",
-  "HONYFLOUR"
+  "AIRTELAFRI",
+  "NGXGROUP"
  ],
  "criteria": {
   "min_price": 2.0,
@@ -20,55 +20,55 @@
  "sector_ranking": [
   {
    "sector": "UTILITIES",
-   "avg_30d": 15.17
-  },
-  {
-   "sector": "HEALTHCARE",
-   "avg_30d": 2.98
-  },
-  {
-   "sector": "CONSUMER GOODS",
-   "avg_30d": 2.35
-  },
-  {
-   "sector": "FINANCIAL SERVICES",
-   "avg_30d": 0.46
-  },
-  {
-   "sector": "NATURAL RESOURCES",
-   "avg_30d": 0.03
-  },
-  {
-   "sector": "CONSTRUCTION/REAL ESTATE",
-   "avg_30d": -0.94
-  },
-  {
-   "sector": "ICT",
-   "avg_30d": -3.2
-  },
-  {
-   "sector": "INDUSTRIAL GOODS",
-   "avg_30d": -3.43
-  },
-  {
-   "sector": "CONGLOMERATES",
-   "avg_30d": -3.91
+   "avg_30d": 12.84
   },
   {
    "sector": "OIL AND GAS",
-   "avg_30d": -4.03
+   "avg_30d": 4.04
+  },
+  {
+   "sector": "FINANCIAL SERVICES",
+   "avg_30d": 2.48
+  },
+  {
+   "sector": "HEALTHCARE",
+   "avg_30d": 0.94
+  },
+  {
+   "sector": "CONSUMER GOODS",
+   "avg_30d": 0.51
+  },
+  {
+   "sector": "ICT",
+   "avg_30d": -1.37
+  },
+  {
+   "sector": "CONGLOMERATES",
+   "avg_30d": -1.5
+  },
+  {
+   "sector": "NATURAL RESOURCES",
+   "avg_30d": -2.92
+  },
+  {
+   "sector": "CONSTRUCTION/REAL ESTATE",
+   "avg_30d": -3.14
+  },
+  {
+   "sector": "INDUSTRIAL GOODS",
+   "avg_30d": -3.59
   },
   {
    "sector": "SERVICES",
-   "avg_30d": -5.58
-  },
-  {
-   "sector": "INVESTMENT",
-   "avg_30d": -8.33
+   "avg_30d": -4.83
   },
   {
    "sector": "AGRICULTURE",
-   "avg_30d": -16.11
+   "avg_30d": -9.35
+  },
+  {
+   "sector": "INVESTMENT",
+   "avg_30d": -10.2
   }
  ]
 }

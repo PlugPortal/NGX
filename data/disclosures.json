@@ -4349,6 +4349,36 @@
   "ticker": "OANDO",
   "title": "OANDO PLC-OANDO PRESS RELEASE"
  },
+ "48480": {
+  "category": "Board Meeting",
+  "date": "2026-12-03",
+  "first_seen": "2026-12-03T21:10:05+01:00",
+  "id": "48480",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48480_SUNU_ASSURANCES_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+  "summary": "* SUNU Assurances Nigeria Plc announced that a meeting of its Board of Directors is scheduled for Friday, 18 December 2026.\n* The primary purpose of the board meeting is to consider and approve the Company’s 2027 budget, amongst other matters.",
+  "ticker": "SUNUASSUR",
+  "title": "SUNU ASSURANCES NIGERIA PLC- NOTICES OF BOARD MEETING (BM) - NOTICE"
+ },
+ "48482": {
+  "category": "AGM Notice",
+  "date": "2026-12-03",
+  "first_seen": "2026-12-03T21:10:05+01:00",
+  "id": "48482",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48482_TRIPPLE_GEE_AND_COMPANY_PLC.-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_DECEMBER_2026.pdf",
+  "summary": "* Tripple Gee & Company Plc will host its 36th Annual General Meeting (AGM) virtually on Wednesday, 20th January 2027, at 11:00 am.\n* Key ordinary business includes laying before members the Audited Financial Statements for the year ended 31st March 2026, re-electing directors retiring by rotation (Mrs. Adebimpe A. Giwa and Mr. Samuel L. Ayininuola), and authorizing the remuneration of independent auditors.\n* The company's Register of Members and Transfer Book will be closed from Wednesday, 6th January 2027, to Monday, 11th January 2027.\n* Shareholders wishing to submit questions in writing before the meeting must do so via the Company Secretary on or before the close of business on Tuesday, 19th January 2027.",
+  "ticker": "TRIPPLEG",
+  "title": "TRIPPLE GEE AND COMPANY PLC.- NOTICES OF ANNUAL GENERAL MEETING (AGM) -"
+ },
+ "48484": {
+  "category": "Corporate Action",
+  "date": "2026-12-03",
+  "first_seen": "2026-12-03T21:10:05+01:00",
+  "id": "48484",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48484_PRESTIGE_ASSURANCE_PLC-OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Prestige Assurance Plc held its Board of Directors' meeting on Wednesday, 2nd December 2026.\n* The Board considered and approved the Company's Budget for the 2027 financial year.",
+  "ticker": "PRESTIGE",
+  "title": "PRESTIGE ASSURANCE PLC-OUTCOME OF BOARD MEETING"
+ },
  "61": {
   "category": "Director Dealing",
   "date": "2026-11-25",
@@ -4558,6 +4588,26 @@
   "summary": "* Chapel Hill Denham Nigeria Infrastructure Debt Fund announced a Q3 2026 distribution of N4.53 per unit for the period ending September 30, 2026.\n* The qualification date is October 21, 2026, the register will close on October 22, 2026, and payment will be made on October 29, 2026.\n* Distributions will be paid electronically to unitholders on the register as of October 21 who have completed the E-Mandate Form.",
   "ticker": "NIDF",
   "title": "NIGERIA INFRASTRUCTURE DEBT FUND - Q3 2026 DISTRIBUTION ANNOUNCEMENT"
+ },
+ "NREIT|2026-12-03|NIGERIA REAL ESTATE INVESTMENT TRUST FUND - Q3 2026 DISTRIBUTION": {
+  "category": "Corporate Action",
+  "date": "2026-12-03",
+  "first_seen": "2026-12-03T21:10:05+01:00",
+  "id": "NREIT|2026-12-03|NIGERIA REAL ESTATE INVESTMENT TRUST FUND - Q3 2026 DISTRIBUTION",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/NREIT_Q3_2026_Distribution.pdf",
+  "summary": "- Chapel Hill Denham Nigeria Real Estate Investment Trust announced a Q3 2026 distribution of N1.52 per unit for unitholders on the register as of 10 December 2026.\n- The qualification date is set for 10 December 2026, with the closure of the register on 11 December 2026.\n- Distribution payments will be made electronically to eligible unitholders on 21 December 2026.",
+  "ticker": "NREIT",
+  "title": "NIGERIA REAL ESTATE INVESTMENT TRUST FUND - Q3 2026 DISTRIBUTION"
+ },
+ "NREIT|2026-12-03|NIGERIA REAL ESTATE INVESTMENT TRUST FUND - SUCCESSFUL COMPLETION OF SERIES 6 OFFER": {
+  "category": "Corporate Action",
+  "date": "2026-12-03",
+  "first_seen": "2026-12-03T21:10:05+01:00",
+  "id": "NREIT|2026-12-03|NIGERIA REAL ESTATE INVESTMENT TRUST FUND - SUCCESSFUL COMPLETION OF SERIES 6 OFFER",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/NREIT_-_Completion_of_Series_6_Offer.pdf",
+  "summary": "* Chapel Hill Denham Nigeria Real Estate Investment Trust (NREIT) successfully completed its Series 6 Offer, allotting 181,114,000 units to 119 investors at ₦105.00 per unit.\n* The offering raised a total of ₦19.02 billion under the Fund's ₦400 billion Issuance Programme, with allotment approval received from the SEC on 5 November 2026.\n* Proceeds from the Series 6 Offer will be deployed to acquire target assets that generate foreign currency (US Dollar) rental income.",
+  "ticker": "NREIT",
+  "title": "NIGERIA REAL ESTATE INVESTMENT TRUST FUND - SUCCESSFUL COMPLETION OF SERIES 6 OFFER"
  },
  "SUNUASSUR|2026-09-30|SUNU ASSURANCES NIGERIA PLC - NOTICE OF BOARD MEETING AND CLOSED PERIOD": {
   "category": "Board Meeting",
