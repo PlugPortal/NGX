@@ -1,8 +1,7 @@
 {
- "run_at": "2026-12-03T20:13:48",
+ "run_at": "2026-12-05T01:46:41",
  "candidates": [
-  "AIRTELAFRI",
-  "NGXGROUP"
+  "AIRTELAFRI"
  ],
  "criteria": {
   "min_price": 2.0,

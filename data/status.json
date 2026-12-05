@@ -1,19 +1,18 @@
 {
- "run_at": "2026-12-03T21:10:02+01:00",
+ "run_at": "2026-12-05T02:46:39+01:00",
  "steps": {
   "disclosures": {
    "backfilled_tickers": 0,
-   "new": 5,
+   "new": 4,
    "new_ids": [
-    "48484",
-    "NREIT|2026-12-03|NIGERIA REAL ESTATE INVESTMENT TRUST FUND - Q3 2026 DISTRIBUTION",
-    "NREIT|2026-12-03|NIGERIA REAL ESTATE INVESTMENT TRUST FUND - SUCCESSFUL COMPLETION OF SERIES 6 OFFER",
-    "48482",
-    "48480"
+    "103",
+    "158",
+    "48486",
+    "48485"
    ],
    "ok": true,
-   "seconds": 0.5,
-   "total": 472
+   "seconds": 0.2,
+   "total": 476
   },
   "fundamentals": {
    "missing": [
@@ -42,37 +41,37 @@
    ],
    "ok": true,
    "rows": 119,
-   "seconds": 0.7
+   "seconds": 0.3
   },
   "fx": {
    "ok": true,
    "rates": {
-    "CNY/NGN": "₦207.90",
-    "EUR/NGN": "₦1498.10",
-    "GBP/NGN": "₦1795.92",
-    "USD/NGN": "₦1384.56"
+    "CNY/NGN": "₦207.70",
+    "EUR/NGN": "₦1496.97",
+    "GBP/NGN": "₦1794.58",
+    "USD/NGN": "₦1385.57"
    },
    "rows": 1,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   "market_wrap": {
+   "note": "No market wrap published yet for 2026-12-05",
    "ok": true,
-   "rows": 1,
-   "seconds": 0.9,
-   "source": "https://koboterminal.com/ngx-market-wrap/2026-12-03"
+   "rows": 0,
+   "seconds": 0.9
   },
   "prices": {
    "missing": [],
    "ok": true,
    "rows": 141,
-   "seconds": 0.5
+   "seconds": 0.3
   },
   "profiles": {
-   "due": 141,
+   "due": 0,
    "failed": [],
-   "fetched": 141,
+   "fetched": 0,
    "ok": true,
-   "seconds": 222.3
+   "seconds": 0.0
   },
   "results": {
    "ok": true,
@@ -80,10 +79,10 @@
    "seconds": 0.0
   },
   "swing_screen": {
-   "candidates": 2,
+   "candidates": 1,
    "ok": true,
    "scored": 141,
-   "seconds": 0.1
+   "seconds": 0.0
   }
  },
  "tickers": 141

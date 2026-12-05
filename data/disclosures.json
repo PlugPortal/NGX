@@ -1,4 +1,14 @@
 {
+ "103": {
+  "category": "Earnings Forecast",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-05T02:46:40+01:00",
+  "id": "103",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/103_Q1_2027_EARNINGS_FORECAST-_NGX-signed.pdf",
+  "summary": "* AXA Mansard Insurance Plc presented its forecast profit and loss accounts and cash flow information for the first quarter of 2027 to The Nigerian Exchange Group.\n* The company projected an insurance revenue of ₦52,104,540,000 and an insurance service result of ₦7,154,107,000 for the period.\n* Profit Before Taxation was forecasted at ₦4,443,917,000, leading to an estimated Profit After Taxation of ₦3,777,330,000.\n* Cash and bank balances are projected to close the period at ₦39,076,326,000, following a net decrease of ₦480,866,000 in cash and cash equivalents.",
+  "ticker": "MANSARD",
+  "title": "AXA MANSARD INSURANCE PLC EARNINGFORCAST"
+ },
  "113": {
   "category": "Earnings Forecast",
   "date": "2026-10-20",
@@ -38,6 +48,16 @@
   "summary": "* Royal Exchange PLC released its Q3 2026 earnings forecast for the nine months ended 30 September 2026.\n* Total operating income was reported at N641,293 thousand, driven significantly by N455,246 thousand in share of profit on investment in associates and N153,975 thousand in investment income.\n* The company recorded a profit before and after taxation of N98,241 thousand, with administrative expenses standing at N544,884 thousand.",
   "ticker": "ROYALEX",
   "title": "ROYAL EXCHANGE PLC. EARNINGFORCAST"
+ },
+ "158": {
+  "category": "Earnings Forecast",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-05T02:46:40+01:00",
+  "id": "158",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/158_PROFIT_FORECAST_FOR_THE_Q4_2026.pdf",
+  "summary": "",
+  "ticker": "SOVRENINS",
+  "title": "SOVEREIGN TRUST INSURANCE PLC EARNINGFORCAST"
  },
  "173": {
   "category": "Director Dealing",
@@ -4378,6 +4398,26 @@
   "summary": "* Prestige Assurance Plc held its Board of Directors' meeting on Wednesday, 2nd December 2026.\n* The Board considered and approved the Company's Budget for the 2027 financial year.",
   "ticker": "PRESTIGE",
   "title": "PRESTIGE ASSURANCE PLC-OUTCOME OF BOARD MEETING"
+ },
+ "48485": {
+  "category": "Corporate Action",
+  "date": "2026-12-03",
+  "first_seen": "2026-12-05T02:46:40+01:00",
+  "id": "48485",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48485_BETA_GLASS_PLC-BETA_GLASS_PLC_-_PRESS_RELEASE_ON_CHANGES_TO_THE_BOARD_OF_DIRECTORS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Beta Glass Plc appointed Dr. Obinna Anyalebechi as its new Chief Executive Officer, effective 25 January 2027, succeeding Alexander Gendis.\n* Dr. Anyalebechi brings over fifteen years of leadership experience in the consumer goods sector, including previous senior roles across Diageo businesses in Tanzania, the United Kingdom, Ghana, and Nigeria.\n* Mr. Ali-Abbas Punjani was appointed as a Non-Executive Director of the Company, effective 3 December 2026, bringing over twelve years of experience in investment banking and private equity.",
+  "ticker": "BETAGLAS",
+  "title": "BETA GLASS PLC-BETA GLASS PLC - PRESS RELEASE ON CHANGES TO THE BOARD OF DIRECTORS"
+ },
+ "48486": {
+  "category": "Corporate Action",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-05T02:46:40+01:00",
+  "id": "48486",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48486_EUNISELL_INTERLINKED_PLC-2026_AGM_RESOLUTION_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* The shareholders adopted the Audited Financial Statements and reports for the year ended June 30, 2026, at the 45th AGM held on December 2, 2026.\n* Mr. Chika Ikenga, Mallam Surajudeen Balarabe Yakubu, and Mr. Ajibola Edwards were re-elected as Directors of the company.\n* Mr. Bosun Shyllon, Mr. Amusa-Oseni Aaron Adekunle, and Mrs. Folake Ogunwo were appointed to the Audit Committee alongside Non-Executive Directors Mr. Kayode Awobodu and Mr. Ajibola Edwards.\n* The remuneration for Non-Executive Directors for the year ending June 30, 2027, and until further notice was fixed at ₦20,000,000.00.",
+  "ticker": "EUNISELL",
+  "title": "EUNISELL INTERLINKED PLC-2026 AGM RESOLUTION"
  },
  "61": {
   "category": "Director Dealing",
