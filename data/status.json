@@ -1,17 +1,12 @@
 {
- "run_at": "2026-12-05T02:46:39+01:00",
+ "run_at": "2026-12-08T07:25:56+01:00",
  "steps": {
   "disclosures": {
    "backfilled_tickers": 0,
-   "new": 4,
-   "new_ids": [
-    "103",
-    "158",
-    "48486",
-    "48485"
-   ],
+   "new": 0,
+   "new_ids": [],
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.5,
    "total": 476
   },
   "fundamentals": {
@@ -22,7 +17,6 @@
     "AVACAP",
     "AVAIF",
     "BAPLC",
-    "DANGSUGAR",
     "EKOCORP",
     "EUNISELL",
     "GEREGU",
@@ -40,31 +34,31 @@
     "ZICHIS"
    ],
    "ok": true,
-   "rows": 119,
-   "seconds": 0.3
+   "rows": 120,
+   "seconds": 0.6
   },
   "fx": {
    "ok": true,
    "rates": {
-    "CNY/NGN": "₦207.70",
-    "EUR/NGN": "₦1496.97",
-    "GBP/NGN": "₦1794.58",
-    "USD/NGN": "₦1385.57"
+    "CNY/NGN": "₦208.14",
+    "EUR/NGN": "₦1507.67",
+    "GBP/NGN": "₦1802.54",
+    "USD/NGN": "₦1387.64"
    },
    "rows": 1,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "market_wrap": {
-   "note": "No market wrap published yet for 2026-12-05",
+   "note": "No market wrap published yet for 2026-12-08",
    "ok": true,
    "rows": 0,
-   "seconds": 0.9
+   "seconds": 0.7
   },
   "prices": {
    "missing": [],
    "ok": true,
    "rows": 141,
-   "seconds": 0.3
+   "seconds": 3.3
   },
   "profiles": {
    "due": 0,
