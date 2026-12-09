@@ -1,7 +1,8 @@
 {
- "run_at": "2026-12-08T06:26:01",
+ "run_at": "2026-12-09T04:06:02",
  "candidates": [
-  "AIRTELAFRI"
+  "AIRTELAFRI",
+  "WEMABANK"
  ],
  "criteria": {
   "min_price": 2.0,

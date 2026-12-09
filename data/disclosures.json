@@ -1,4 +1,14 @@
 {
+ "100": {
+  "category": "Earnings Forecast",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-09T05:06:02+01:00",
+  "id": "100",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/100_CERTIFICATION_FOR_EARNINGS_FORECAST_FOR_FIRST_QUARTER_2027.pdf",
+  "summary": "* Linkage Assurance PLC released its certified Earnings Forecast for the first quarter ending 31 March 2027.\n* Projected **Profit Before Tax** is **N1,295,287,000**, with a forecast **Profit After Tax** of **N1,230,523,000**.\n* Total **Insurance revenue** is projected at **N14,433,636,000**, alongside an expected **Investment Income** of **N2,585,673,000**.\n* The cash and bank balance is forecasted to close at **N3,405,504,000** at the end of the period.",
+  "ticker": "LINKASSURE",
+  "title": "LINKAGE ASSURANCE PLC EARNINGFORCAST"
+ },
  "103": {
   "category": "Earnings Forecast",
   "date": "2026-12-04",
@@ -4418,6 +4428,46 @@
   "summary": "* The shareholders adopted the Audited Financial Statements and reports for the year ended June 30, 2026, at the 45th AGM held on December 2, 2026.\n* Mr. Chika Ikenga, Mallam Surajudeen Balarabe Yakubu, and Mr. Ajibola Edwards were re-elected as Directors of the company.\n* Mr. Bosun Shyllon, Mr. Amusa-Oseni Aaron Adekunle, and Mrs. Folake Ogunwo were appointed to the Audit Committee alongside Non-Executive Directors Mr. Kayode Awobodu and Mr. Ajibola Edwards.\n* The remuneration for Non-Executive Directors for the year ending June 30, 2027, and until further notice was fixed at ₦20,000,000.00.",
   "ticker": "EUNISELL",
   "title": "EUNISELL INTERLINKED PLC-2026 AGM RESOLUTION"
+ },
+ "48489": {
+  "category": "Board Meeting",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-09T05:06:02+01:00",
+  "id": "48489",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48489_PZ_CUSSONS_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+  "summary": "* PZ Cussons Nigeria Plc announced a Board meeting scheduled for Monday, 21st December 2026, to consider the Unaudited Financial Statements for the period ended 30th November 2026.\n* A closed period for trading in the company's shares commenced on 1st December 2026 and will last until twenty-four (24) hours after the results are released to the market.\n* Insiders and their connected persons are strictly prohibited from dealing directly or indirectly in the company's securities during this closed period.",
+  "ticker": "PZ",
+  "title": "PZ CUSSONS NIGERIA PLC- NOTICES OF BOARD MEETING (BM) - NOTICE"
+ },
+ "48490": {
+  "category": "Corporate Action",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-09T05:06:02+01:00",
+  "id": "48490",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48490_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "",
+  "ticker": "AIRTELAFRI",
+  "title": "AIRTEL AFRICA PLC-NOTIFICATION OF TRANSACTION IN OWN SHARES"
+ },
+ "48491": {
+  "category": "Corporate Action",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-09T05:06:02+01:00",
+  "id": "48491",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48491_SEPLAT_ENERGY_PLC-CURRENCY_EXCHANGE_RATE_FOR_SPECIAL_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Seplat Energy announced the applicable currency exchange rate for the special transaction dividend payable to shareholders who elected to receive their dividend in Naira ($\\text{₦}$).\n* The exchange rate used is the Nigerian Foreign Exchange Market (NFEM) rate published by the Central Bank of Nigeria on 7 December 2026.\n* The applicable exchange rate is set at **US$1 = $\\text{₦}$ 1,387.64**.",
+  "ticker": "SEPLAT",
+  "title": "SEPLAT ENERGY PLC-CURRENCY EXCHANGE RATE FOR SPECIAL TRANSACTION DIVIDEND"
+ },
+ "48492": {
+  "category": "Corporate Action",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-09T05:06:02+01:00",
+  "id": "48492",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48492_MORISON_INDUSTRIES_PLC.-RESOLUTIONS_PASSED_AT_71ST_AGM_OF_MORISON_PLC_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Morison Industries Plc held its 71st Annual General Meeting on December 3, 2026, where members approved the Audited Financial Statements for the year ended December 31, 2025.\n* Mr. John Adekoje was re-elected as a Non-Executive Director, and Mr. Matthew Akinlade was newly appointed as a Non-Executive Director.\n* Shareholder and Board representatives were elected and appointed to the Statutory Audit Committee, respectively.\n* The appointment of new External Auditors was approved, with Directors authorized to fix their remuneration, alongside disclosures on managerial remuneration and the fixing of Non-Executive Directors' remuneration.",
+  "ticker": "MORISON",
+  "title": "MORISON INDUSTRIES PLC.-RESOLUTIONS PASSED AT 71ST AGM OF MORISON PLC"
  },
  "61": {
   "category": "Director Dealing",
