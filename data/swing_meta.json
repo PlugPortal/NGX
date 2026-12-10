@@ -1,7 +1,6 @@
 {
- "run_at": "2026-12-09T04:06:02",
+ "run_at": "2026-12-10T08:20:10",
  "candidates": [
-  "AIRTELAFRI",
   "WEMABANK"
  ],
  "criteria": {
@@ -19,56 +18,56 @@
  },
  "sector_ranking": [
   {
-   "sector": "UTILITIES",
-   "avg_30d": 12.84
-  },
-  {
-   "sector": "OIL AND GAS",
-   "avg_30d": 4.04
-  },
-  {
-   "sector": "FINANCIAL SERVICES",
-   "avg_30d": 2.48
+   "sector": "INVESTMENT",
+   "avg_30d": 2.68
   },
   {
    "sector": "HEALTHCARE",
-   "avg_30d": 0.94
-  },
-  {
-   "sector": "CONSUMER GOODS",
-   "avg_30d": 0.51
-  },
-  {
-   "sector": "ICT",
-   "avg_30d": -1.37
+   "avg_30d": 2.22
   },
   {
    "sector": "CONGLOMERATES",
-   "avg_30d": -1.5
+   "avg_30d": 1.65
   },
   {
-   "sector": "NATURAL RESOURCES",
-   "avg_30d": -2.92
+   "sector": "OIL AND GAS",
+   "avg_30d": 1.56
   },
   {
-   "sector": "CONSTRUCTION/REAL ESTATE",
-   "avg_30d": -3.14
+   "sector": "FINANCIAL SERVICES",
+   "avg_30d": 0.67
+  },
+  {
+   "sector": "UTILITIES",
+   "avg_30d": 0.0
+  },
+  {
+   "sector": "CONSUMER GOODS",
+   "avg_30d": -0.78
   },
   {
    "sector": "INDUSTRIAL GOODS",
-   "avg_30d": -3.59
+   "avg_30d": -1.29
+  },
+  {
+   "sector": "ICT",
+   "avg_30d": -2.34
+  },
+  {
+   "sector": "CONSTRUCTION/REAL ESTATE",
+   "avg_30d": -3.56
   },
   {
    "sector": "SERVICES",
-   "avg_30d": -4.83
+   "avg_30d": -5.89
+  },
+  {
+   "sector": "NATURAL RESOURCES",
+   "avg_30d": -8.3
   },
   {
    "sector": "AGRICULTURE",
-   "avg_30d": -9.35
-  },
-  {
-   "sector": "INVESTMENT",
-   "avg_30d": -10.2
+   "avg_30d": -11.05
   }
  ]
 }
