@@ -1,63 +1,6 @@
 {
- "generated": "2026-11-27T03:09:20+01:00",
+ "generated": "2026-12-11T10:42:09+01:00",
  "ideas": [
-  {
-   "facts": {
-    "capital_raises_90d": [],
-    "director_dealings_90d": [
-     {
-      "date": "2026-10-16",
-      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/236_Mr._Sehinde_Adenagbe_-_Share_Dealing_Notification.pdf",
-      "price": 168.9,
-      "shares": 40000,
-      "side": "BUY"
-     }
-    ],
-    "eps_basis": "no comparable periods",
-    "eps_growth_pct": null,
-    "last_results": {
-     "date": "2026-10-23",
-     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48151_NIGERIAN_EXCHANGE_GROUP_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-     "summary": "• September 2026 Ytd | Unaudited\n• Revenue: ₦27.26bn | PAT: ₦14.69bn | Equity: ₦61.07bn | Assets: ₦79.11bn\n• Shareholders approved a 1-for-3 bonus share issue on 29 April 2026, increasing share capital by ₦367.4m via retained earnings.",
-     "title": "NIGERIAN EXCHANGE GROUP PLC- QUARTER 3 - FINANCIAL STATEMENT FOR 2026"
-    },
-    "meetings_90d": [],
-    "sales_basis": "no comparable periods",
-    "sales_growth_pct": null
-   },
-   "name": "Nigerian Exchange Group Plc",
-   "passed": 9,
-   "plan": {
-    "entry": 168.0,
-    "entry_low": 162.96,
-    "entry_text": "Entry zone ₦162.96 – ₦168.00",
-    "notes": [],
-    "price_action": {
-     "below_52w_high_pct": 14.68,
-     "chg_1d": 0.6,
-     "chg_1y": 223.64,
-     "chg_30d": 1.21,
-     "chg_7d": -2.89,
-     "chg_ytd": 138.57,
-     "high_52w": 196.9,
-     "low_52w": 51.1,
-     "price": 168.0,
-     "range_position_pct": 80.18,
-     "rs_rank": 94.29,
-     "volume_vs_avg": 0.5,
-     "vs_20d_avg_pct": 0.07
-    },
-    "risk_per_trade_pct": 1,
-    "setup": "Pullback in uptrend",
-    "shares_per_1m_capital": 744,
-    "stop": 154.56,
-    "stop_pct": 8,
-    "target_2r": 194.88,
-    "target_3r": 208.32
-   },
-   "sector": "FINANCIAL SERVICES",
-   "ticker": "NGXGROUP"
-  },
   {
    "facts": {
     "capital_raises_90d": [],
@@ -65,53 +8,47 @@
     "eps_basis": "no comparable periods",
     "eps_growth_pct": null,
     "last_results": {
-     "date": "2026-10-30",
-     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48271_HONEYWELL_FLOUR_MILL_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-     "summary": "• Q2 2027 (6 months ended September 30, 2026) | Unaudited\n• Revenue: ₦233.79bn | PAT: ₦22.61bn | EPS: 285.09k | Equity: ₦74.95bn | Assets: ₦294.43bn\n• Group revenue increased by 41% year-on-year to ₦233.79 billion, driven by strong performance across operating segments.\n• Profit before tax surged by 1,115% to ₦31.40 billion, supported by improved gross profit and net finance income.",
-     "title": "HONEYWELL FLOUR MILL PLC- QUARTER 2 - FINANCIAL STATEMENT FOR 2027"
+     "date": "2026-10-29",
+     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48220_SEPLAT_ENERGY_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+     "summary": "• 9M 2026 | Unaudited\n• Revenue: ₦3,776.1bn | PAT: ₦355.56bn | EPS: 580.72k | Equity: ₦2,419.5bn | Assets: ₦8,178.6bn\n• Gross profit increased 35% YoY to ₦1,623.8bn, driven by stronger realised hydrocarbon prices and increased production.\n• Total tax expense of ₦987.1bn reflects an effective tax rate of 74%, lower than the prior year due to the PIA conversion of onshore assets.",
+     "title": "SEPLAT ENERGY PLC- QUARTER 3 - FINANCIAL STATEMENT FOR 2026"
     },
-    "meetings_90d": [
-     {
-      "date": "2026-10-21",
-      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48110_HONEYWELL_FLOUR_MILL_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-      "title": "HONEYWELL FLOUR MILL PLC- NOTICES OF BOARD MEETING (BM) - NOTICE"
-     }
-    ],
+    "meetings_90d": [],
     "sales_basis": "no comparable periods",
     "sales_growth_pct": null
    },
-   "name": "Honeywell Flour Mills Plc",
-   "passed": 9,
+   "name": "Seplat Energy Plc",
+   "passed": 8,
    "plan": {
-    "entry": 35.2,
-    "entry_low": 34.14,
-    "entry_text": "Entry zone ₦34.14 – ₦35.20",
+    "entry": 16665.0,
+    "entry_low": 16665.0,
+    "entry_text": "Buy-stop above the 52-week high: ₦16,665.00",
     "notes": [],
     "price_action": {
-     "below_52w_high_pct": 11.56,
-     "chg_1d": -0.14,
-     "chg_1y": 95.83,
-     "chg_30d": 79.39,
-     "chg_7d": -8.57,
-     "chg_ytd": 60.96,
-     "high_52w": 39.8,
-     "low_52w": 14.0,
-     "price": 35.2,
-     "range_position_pct": 82.17,
-     "rs_rank": 85.71,
-     "volume_vs_avg": 0.18,
-     "vs_20d_avg_pct": 11.52
+     "below_52w_high_pct": 3.52,
+     "chg_1d": 0.0,
+     "chg_1y": 174.03,
+     "chg_30d": -0.51,
+     "chg_7d": -1.99,
+     "chg_ytd": 174.03,
+     "high_52w": 16500.0,
+     "low_52w": 5610.0,
+     "price": 15918.6,
+     "range_position_pct": 94.66,
+     "rs_rank": 95.0,
+     "volume_vs_avg": 0.01,
+     "vs_20d_avg_pct": -1.87
     },
     "risk_per_trade_pct": 1,
-    "setup": "Pullback in uptrend",
-    "shares_per_1m_capital": 3551,
-    "stop": 32.38,
+    "setup": "Breakout watch",
+    "shares_per_1m_capital": 7,
+    "stop": 15331.8,
     "stop_pct": 8,
-    "target_2r": 40.83,
-    "target_3r": 43.65
+    "target_2r": 19331.4,
+    "target_3r": 20664.6
    },
-   "sector": "CONSUMER GOODS",
-   "ticker": "HONYFLOUR"
+   "sector": "OIL AND GAS",
+   "ticker": "SEPLAT"
   },
   {
    "facts": {
@@ -140,36 +77,36 @@
    "name": "Wema Bank Plc",
    "passed": 9,
    "plan": {
-    "entry": 32.4,
-    "entry_low": 31.43,
-    "entry_text": "Entry zone ₦31.43 – ₦32.40",
+    "entry": 33.7,
+    "entry_low": 32.69,
+    "entry_text": "Entry zone ₦32.69 – ₦33.70",
     "notes": [],
     "price_action": {
-     "below_52w_high_pct": 10.0,
+     "below_52w_high_pct": 6.39,
      "chg_1d": 0.0,
-     "chg_1y": 77.05,
-     "chg_30d": 8.36,
-     "chg_7d": -1.82,
-     "chg_ytd": 58.82,
+     "chg_1y": 79.26,
+     "chg_30d": 5.31,
+     "chg_7d": 0.3,
+     "chg_ytd": 65.2,
      "high_52w": 36.0,
-     "low_52w": 17.9,
-     "price": 32.4,
-     "range_position_pct": 80.11,
-     "rs_rank": 79.29,
-     "volume_vs_avg": 0.26,
-     "vs_20d_avg_pct": -0.49
+     "low_52w": 18.0,
+     "price": 33.7,
+     "range_position_pct": 87.22,
+     "rs_rank": 80.0,
+     "volume_vs_avg": 0.06,
+     "vs_20d_avg_pct": 1.77
     },
     "risk_per_trade_pct": 1,
     "setup": "Pullback in uptrend",
-    "shares_per_1m_capital": 3858,
-    "stop": 29.81,
+    "shares_per_1m_capital": 3709,
+    "stop": 31.0,
     "stop_pct": 8,
-    "target_2r": 37.58,
-    "target_3r": 40.18
+    "target_2r": 39.09,
+    "target_3r": 41.79
    },
    "sector": "FINANCIAL SERVICES",
    "ticker": "WEMABANK"
   }
  ],
- "week_of": "2026-11-23"
+ "week_of": "2026-12-07"
 }
