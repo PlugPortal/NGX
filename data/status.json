@@ -1,25 +1,12 @@
 {
- "run_at": "2026-12-15T15:39:37+01:00",
+ "run_at": "2026-12-16T09:55:33+01:00",
  "steps": {
   "disclosures": {
    "backfilled_tickers": 0,
-   "new": 12,
-   "new_ids": [
-    "48516",
-    "48515",
-    "48514",
-    "48513",
-    "48512",
-    "48511",
-    "IMG|2026-12-15|INDUSTRIAL & MEDICAL GASES NIGERIA PLC - APPOINTMENT OF A SUBSTANTIVE MANAGING DIRECTOR",
-    "168",
-    "48510",
-    "48504",
-    "48506",
-    "119"
-   ],
+   "new": 0,
+   "new_ids": [],
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 516
   },
   "fundamentals": {
@@ -44,15 +31,15 @@
    ],
    "ok": true,
    "rows": 124,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   "fx": {
    "ok": true,
    "rates": {
-    "CNY/NGN": "₦208.82",
-    "EUR/NGN": "₦1503.60",
-    "GBP/NGN": "₦1,800.02",
-    "USD/NGN": "₦1397.53"
+    "CNY/NGN": "₦208.75",
+    "EUR/NGN": "₦1501.20",
+    "GBP/NGN": "₦1,793.94",
+    "USD/NGN": "₦1398.68"
    },
    "rows": 1,
    "seconds": 0.2
@@ -61,13 +48,13 @@
    "ok": true,
    "rows": 1,
    "seconds": 0.5,
-   "source": "https://koboterminal.com/ngx-market-wrap/2026-12-15"
+   "source": "https://koboterminal.com/ngx-market-wrap/2026-12-16"
   },
   "prices": {
    "missing": [],
    "ok": true,
    "rows": 141,
-   "seconds": 0.7
+   "seconds": 0.4
   },
   "profiles": {
    "due": 0,
