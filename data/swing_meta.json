@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T08:55:35",
+ "run_at": "2026-12-17T00:58:13",
  "candidates": [
   "SEPLAT",
   "WEMABANK"
@@ -19,56 +19,56 @@
  },
  "sector_ranking": [
   {
-   "sector": "INVESTMENT",
-   "avg_30d": 2.68
+   "sector": "OIL AND GAS",
+   "avg_30d": 0.54
   },
   {
    "sector": "HEALTHCARE",
-   "avg_30d": 2.22
-  },
-  {
-   "sector": "CONGLOMERATES",
-   "avg_30d": 1.65
-  },
-  {
-   "sector": "OIL AND GAS",
-   "avg_30d": 1.56
-  },
-  {
-   "sector": "FINANCIAL SERVICES",
-   "avg_30d": 0.67
+   "avg_30d": 0.04
   },
   {
    "sector": "UTILITIES",
    "avg_30d": 0.0
   },
   {
+   "sector": "FINANCIAL SERVICES",
+   "avg_30d": -2.08
+  },
+  {
+   "sector": "CONGLOMERATES",
+   "avg_30d": -2.37
+  },
+  {
    "sector": "CONSUMER GOODS",
-   "avg_30d": -0.78
-  },
-  {
-   "sector": "INDUSTRIAL GOODS",
-   "avg_30d": -1.29
-  },
-  {
-   "sector": "ICT",
-   "avg_30d": -2.34
+   "avg_30d": -2.85
   },
   {
    "sector": "CONSTRUCTION/REAL ESTATE",
-   "avg_30d": -3.56
+   "avg_30d": -3.13
+  },
+  {
+   "sector": "INVESTMENT",
+   "avg_30d": -3.36
+  },
+  {
+   "sector": "ICT",
+   "avg_30d": -4.07
+  },
+  {
+   "sector": "INDUSTRIAL GOODS",
+   "avg_30d": -4.71
   },
   {
    "sector": "SERVICES",
-   "avg_30d": -5.89
+   "avg_30d": -8.06
   },
   {
    "sector": "NATURAL RESOURCES",
-   "avg_30d": -8.3
+   "avg_30d": -8.06
   },
   {
    "sector": "AGRICULTURE",
-   "avg_30d": -11.05
+   "avg_30d": -8.47
   }
  ]
 }
