@@ -1,16 +1,19 @@
 {
- "run_at": "2026-12-18T23:44:29+01:00",
+ "run_at": "2026-12-22T02:22:25+01:00",
  "steps": {
   "disclosures": {
    "backfilled_tickers": 0,
-   "new": 2,
+   "new": 5,
    "new_ids": [
-    "48526",
-    "48524"
+    "48531",
+    "ACCESSCORP|2026-12-21|Access Holdings Plc Appointment of ED by Access Bank",
+    "48529",
+    "48527",
+    "147"
    ],
    "ok": true,
-   "seconds": 0.3,
-   "total": 520
+   "seconds": 0.2,
+   "total": 525
   },
   "fundamentals": {
    "missing": [
@@ -34,30 +37,30 @@
    ],
    "ok": true,
    "rows": 124,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   "fx": {
    "ok": true,
    "rates": {
-    "CNY/NGN": "₦208.37",
-    "EUR/NGN": "₦1496.03",
-    "GBP/NGN": "₦1,788.15",
-    "USD/NGN": "₦1396.99"
+    "CNY/NGN": "₦208.62",
+    "EUR/NGN": "₦1497.44",
+    "GBP/NGN": "₦1,788.51",
+    "USD/NGN": "₦1398.69"
    },
    "rows": 1,
    "seconds": 0.1
   },
   "market_wrap": {
+   "note": "No market wrap published yet for 2026-12-22",
    "ok": true,
-   "rows": 1,
-   "seconds": 0.6,
-   "source": "https://koboterminal.com/ngx-market-wrap/2026-12-18"
+   "rows": 0,
+   "seconds": 0.7
   },
   "prices": {
    "missing": [],
    "ok": true,
    "rows": 141,
-   "seconds": 0.5
+   "seconds": 2.4
   },
   "profiles": {
    "due": 0,
@@ -72,7 +75,7 @@
    "seconds": 0.0
   },
   "swing_screen": {
-   "candidates": 2,
+   "candidates": 3,
    "ok": true,
    "scored": 141,
    "seconds": 0.1

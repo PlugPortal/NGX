@@ -89,6 +89,16 @@
   "ticker": "REDSTAREX",
   "title": "RED STAR EXPRESS PLC EARNINGFORCAST"
  },
+ "147": {
+  "category": "Earnings Forecast",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-22T02:22:28+01:00",
+  "id": "147",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/147_FORECASTQ12027.pdf",
+  "summary": "* Regency Alliance Insurance plc presented its forecast for the 1st Quarter of 2027 to the Nigerian Exchange Limited.\n* The company projected a Profit Before Taxation of ₦440,761,758 and a Profit After Taxation of ₦392,900,714.\n* Forecasted Insurance Revenue stands at ₦6,046,114,646, against an Insurance Result of ₦314,397,962.\n* Cash and bank balances are projected to reach ₦2,683,213,591 by the end of the period.",
+  "ticker": "REGALINS",
+  "title": "REGENCY ALLIANCE INSURANCE PLC EARNINGFORCAST"
+ },
  "15": {
   "category": "Earnings Forecast",
   "date": "2026-12-11",
@@ -4799,6 +4809,36 @@
   "ticker": "SUNUASSUR",
   "title": "SUNU ASSURANCES NIGERIA PLC-SUNU ASSURANCES-BOARD RESOLUTION"
  },
+ "48527": {
+  "category": "Board Meeting",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22T02:22:28+01:00",
+  "id": "48527",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48527_MTN_NIGERIA_COMMUNICATIONS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+  "summary": "* MTN Nigeria Communications PLC announced that its Board of Directors will meet on Wednesday, 24 February 2027, to consider and approve the Audited Condensed Consolidated Financial Statements for the period ending 31 December 2026.\n* A closed period for trading in the company's securities will commence on Friday, 1 January 2027, and remain in effect until 24 hours after the financial statements are released to the public.\n* Insiders and their connected persons are prohibited from directly or indirectly dealing in the company's securities during the closed period.",
+  "ticker": "MTNN",
+  "title": "MTN NIGERIA COMMUNICATIONS PLC- NOTICES OF BOARD MEETING (BM) - NOTICE"
+ },
+ "48529": {
+  "category": "Corporate Action",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22T02:22:28+01:00",
+  "id": "48529",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48529_GUINNESS_NIGERIA_PLC-GUINNESS_NIGERIA_PLC._-_NOTICE_OF_CHANGE_OF_EXECUTIVE_DIRECTOR_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* **Resignation:** Mr. Mayank Kabra will step down as Finance and Strategy Director of Guinness Nigeria Plc, effective January 31, 2027.\n* **New Appointment:** Mr. Prakash Todi has been appointed as the new Finance and Strategy Director, effective February 1, 2027.\n* **Background:** Mr. Todi previously served as the company’s Procurement & Logistics Director starting in June 2025 and brings 15 years of finance and commercial experience across major consumer businesses in Nigeria and India.",
+  "ticker": "GUINNESS",
+  "title": "GUINNESS NIGERIA PLC-GUINNESS NIGERIA PLC. - NOTICE OF CHANGE OF EXECUTIVE DIRECTOR"
+ },
+ "48531": {
+  "category": "Corporate Action",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22T02:22:28+01:00",
+  "id": "48531",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48531_NESTLE_NIGERIA_PLC.-NOTIFICATION_OF_CLOSED_PERIOD_AND_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* A closed period for trading in the securities of Nestlé Nigeria PLC commences on January 1, 2027.\n* The closed period will continue until 24 hours after the release of the 2026 Audited Financial Statements to the NGX.\n* A meeting of the Board of Directors to consider and approve the 2026 Audited Financial Statements is scheduled for February 25, 2027.",
+  "ticker": "NESTLE",
+  "title": "NESTLE NIGERIA PLC.-NOTIFICATION OF CLOSED PERIOD AND BOARD MEETING"
+ },
  "60": {
   "category": "Earnings Forecast",
   "date": "2026-12-09",
@@ -4888,6 +4928,16 @@
   "summary": "• H1 2026 | Unaudited\n• Gross Earnings: ₦2.614tr | PAT: ₦266.7bn | Equity: ₦4.57tr | Assets: ₦55.24tr\n• Reported Profit Before Tax of ₦414.1bn, up 29.2% year-on-year, driven by a 70.0% reduction in impairment charges and a 51.1% increase in net fee and commissions.",
   "ticker": "ACCESSCORP",
   "title": "Access Holdings Plc Six Months 2026 Group Unaudited Results Press Release"
+ },
+ "ACCESSCORP|2026-12-21|Access Holdings Plc Appointment of ED by Access Bank": {
+  "category": "Corporate Action",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22T02:22:28+01:00",
+  "id": "ACCESSCORP|2026-12-21|Access Holdings Plc Appointment of ED by Access Bank",
+  "pdf": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Access_Holdings_Plc_Appointment_of_ED_by_Access_Bank_.pdf",
+  "summary": "* Access Bank Plc has appointed Mr. Abraham Ehijator Aziegbe as Executive Director, Global Operations, effective December 15, 2026.\n* The Central Bank of Nigeria has approved the appointment, which was made on the recommendation of the Governance, Nomination and Remuneration Committee.\n* In his new role, Mr. Aziegbe will oversee both the Bank's operations and customer experience.",
+  "ticker": "ACCESSCORP",
+  "title": "Access Holdings Plc Appointment of ED by Access Bank"
  },
  "BUACEMENT|2026-10-29|BUA CEMENT PLC - UNAUDITED FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026": {
   "category": "Financial Results",
