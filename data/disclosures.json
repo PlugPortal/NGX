@@ -19,6 +19,16 @@
   "ticker": "MANSARD",
   "title": "AXA MANSARD INSURANCE PLC EARNINGFORCAST"
  },
+ "105": {
+  "category": "Director Dealing",
+  "date": "2026-12-22",
+  "first_seen": "2026-12-23T00:48:35+01:00",
+  "id": "105",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/105_INSIDER_DEALING_NOTIFICATION_ASHIRU-MOBOLAJI_SALE_2026_.pdf",
+  "summary": "* **Director/Insider:** Mr. Adebiyi Ashiru-Mobolaji (Executive Director) notified a share-dealing transaction.\n* **Nature of Transaction:** Sale of 8,000,000 Ordinary Shares (Identification Code: MBENEFIT) of Mutual Benefits Assurance Plc.\n* **Price and Volume:** The shares were sold at prices ranging from N2.61k to N2.66k per share, resulting in an aggregate volume of 8,000,000 units.\n* **Transaction Dates:** The transactions took place between 09/12/2026 and 15/12/2026 in Lagos, Nigeria.",
+  "ticker": "MBENEFIT",
+  "title": "MUTUAL BENEFITS ASSURANCE PLC. DIRECTORSDEALINGS"
+ },
  "113": {
   "category": "Earnings Forecast",
   "date": "2026-10-20",
@@ -4838,6 +4848,46 @@
   "summary": "* A closed period for trading in the securities of Nestlé Nigeria PLC commences on January 1, 2027.\n* The closed period will continue until 24 hours after the release of the 2026 Audited Financial Statements to the NGX.\n* A meeting of the Board of Directors to consider and approve the 2026 Audited Financial Statements is scheduled for February 25, 2027.",
   "ticker": "NESTLE",
   "title": "NESTLE NIGERIA PLC.-NOTIFICATION OF CLOSED PERIOD AND BOARD MEETING"
+ },
+ "48532": {
+  "category": "Corporate Action",
+  "date": "2026-12-22",
+  "first_seen": "2026-12-23T00:48:35+01:00",
+  "id": "48532",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48532_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Airtel Africa plc announced the purchase of 2,364,146 ordinary shares in total across the period from 14 December 2026 to 18 December 2026 under its share buyback programme.\n* The repurchased shares were acquired from Barclays Capital Securities Limited at aggregate volume weighted average prices ranging between 282.5002 GBp and 289.9510 GBp across the trading days.\n* All purchased ordinary shares are set to be cancelled as part of the execution of the company's share buyback programme originally announced on 27 November 2026.\n* Since the commencement of the buyback programme on 27 November 2026, the company has purchased 8,292,622 ordinary shares in aggregate at a volume weighted average price of 281.57 GBp per ordinary share.",
+  "ticker": "AIRTELAFRI",
+  "title": "AIRTEL AFRICA PLC-NOTIFICATION OF TRANSACTION IN OWN SHARES"
+ },
+ "48533": {
+  "category": "Corporate Action",
+  "date": "2026-12-22",
+  "first_seen": "2026-12-23T00:48:35+01:00",
+  "id": "48533",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48533_PZ_CUSSONS_NIGERIA_PLC-PZCN-_POST_BOARD_MEETING_NOTIFICATION_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* The Board of Directors of PZ Cussons Nigeria PLC held a meeting on Monday, 21st December 2026, to consider and approve the Unaudited Financial Statements for the second quarter ended 30th November 2026.\n* The company's closed period, which commenced on 1st December 2026, remains in effect until twenty-four (24) hours after the release of the Unaudited Financial Statements to the market.",
+  "ticker": "PZ",
+  "title": "PZ CUSSONS NIGERIA PLC-PZCN- POST BOARD MEETING NOTIFICATION"
+ },
+ "48535": {
+  "category": "Financial Results",
+  "date": "2026-12-22",
+  "first_seen": "2026-12-23T00:48:35+01:00",
+  "id": "48535",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48535_PZ_CUSSONS_NIGERIA_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+  "summary": "",
+  "ticker": "PZ",
+  "title": "PZ CUSSONS NIGERIA PLC- QUARTER 2 - FINANCIAL STATEMENT FOR 2027"
+ },
+ "48537": {
+  "category": "Board Meeting",
+  "date": "2026-12-22",
+  "first_seen": "2026-12-23T00:48:35+01:00",
+  "id": "48537",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48537_AIICO_INSURANCE_PLC.-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+  "summary": "* AIICO Insurance Plc will hold a Board Meeting on January 28, 2027, to review and approve the draft Unaudited Financial Statements for the period ending December 31, 2026 (Q4, 2026).\n* The company will commence a Closed Period starting from Friday, January 1, 2027, until twenty-four (24) hours after the financial statements and other Board decisions are released.\n* During the Closed Period, all company insiders are prohibited from dealing in the securities of the company.",
+  "ticker": "AIICO",
+  "title": "AIICO INSURANCE PLC.- NOTICES OF BOARD MEETING (BM) - NOTICE"
  },
  "60": {
   "category": "Earnings Forecast",

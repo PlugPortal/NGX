@@ -1,19 +1,19 @@
 {
- "run_at": "2026-12-22T02:22:25+01:00",
+ "run_at": "2026-12-23T00:48:33+01:00",
  "steps": {
   "disclosures": {
    "backfilled_tickers": 0,
    "new": 5,
    "new_ids": [
-    "48531",
-    "ACCESSCORP|2026-12-21|Access Holdings Plc Appointment of ED by Access Bank",
-    "48529",
-    "48527",
-    "147"
+    "48537",
+    "48535",
+    "105",
+    "48533",
+    "48532"
    ],
    "ok": true,
-   "seconds": 0.2,
-   "total": 525
+   "seconds": 0.3,
+   "total": 530
   },
   "fundamentals": {
    "missing": [
@@ -37,30 +37,32 @@
    ],
    "ok": true,
    "rows": 124,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   "fx": {
    "ok": true,
    "rates": {
-    "CNY/NGN": "₦208.62",
-    "EUR/NGN": "₦1497.44",
-    "GBP/NGN": "₦1,788.51",
-    "USD/NGN": "₦1398.69"
+    "CNY/NGN": "₦208.53",
+    "EUR/NGN": "₦1495.51",
+    "GBP/NGN": "₦1,788.65",
+    "USD/NGN": "₦1398.59"
    },
    "rows": 1,
    "seconds": 0.1
   },
   "market_wrap": {
-   "note": "No market wrap published yet for 2026-12-22",
+   "note": "No market wrap published yet for 2026-12-23",
    "ok": true,
    "rows": 0,
-   "seconds": 0.7
+   "seconds": 1.0
   },
   "prices": {
-   "missing": [],
+   "missing": [
+    "WAPIC"
+   ],
    "ok": true,
-   "rows": 141,
-   "seconds": 2.4
+   "rows": 140,
+   "seconds": 0.4
   },
   "profiles": {
    "due": 0,
