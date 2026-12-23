@@ -4889,6 +4889,46 @@
   "ticker": "AIICO",
   "title": "AIICO INSURANCE PLC.- NOTICES OF BOARD MEETING (BM) - NOTICE"
  },
+ "48540": {
+  "category": "Corporate Action",
+  "date": "2026-12-23",
+  "first_seen": "2026-12-24T00:42:55+01:00",
+  "id": "48540",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48540_HBM_NIGERIA_PLC-CLOSED_PERIOD_NOTIFICATION_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* HBM Nigeria Plc announced the commencement of a closed period for trading in its shares, starting on Friday, 1st January 2027.\n* The closed period is implemented pursuant to Rule 17.18 of the Issuers' Rules of the Nigerian Exchange Limited.\n* The restriction will remain in effect until twenty-four (24) hours after the Audited Financial Statements for the year ending 31st December 2026 are released to the public.\n* Insiders are strictly prohibited from directly or indirectly dealing in the company's securities during this period.",
+  "ticker": "HBMNG",
+  "title": "HBM NIGERIA PLC-CLOSED PERIOD NOTIFICATION"
+ },
+ "48541": {
+  "category": "Corporate Action",
+  "date": "2026-12-23",
+  "first_seen": "2026-12-24T00:42:55+01:00",
+  "id": "48541",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* PZ Cussons Nigeria PLC reported revenue of ₦145.08 billion for the six months ended 30 November 2026, representing a 13% increase compared to the same period in the previous year.\n* Gross profit grew by 33% to ₦45.70 billion, while core operating profit increased by 29% to ₦19.44 billion due to improved gross margins and operational efficiencies.\n* Profit after tax declined by 52% to ₦10.37 billion, primarily driven by a significantly lower contribution from non-core gains, including disposal and foreign exchange gains.\n* Total equity remained stable at ₦67.12 billion as at 30 November 2026, up slightly from ₦66.64 billion as at 31 May 2026.",
+  "ticker": "PZ",
+  "title": "PZ CUSSONS NIGERIA PLC-PZCN- Q2 FY27 MARKET ANNOUNCEMENT"
+ },
+ "48542": {
+  "category": "Corporate Action",
+  "date": "2026-12-23",
+  "first_seen": "2026-12-24T00:42:55+01:00",
+  "id": "48542",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48542_TRANS-NATIONWIDE_EXPRESS_PLC.-ANNOUNCEMENT_OF_CLOSED_PERIOD_FOR_2026_AUDITED_RESULTS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Trans-Nationwide Express PLC has announced a closed period for trading in its shares in compliance with the rules of the Nigerian Exchange Limited.\n* The closed period will commence on Friday, January 1, 2027.\n* Trading restrictions will remain in place until twenty-four (24) hours after the release of the company's audited financial results for the year ending December 31, 2026.\n* Insiders and their connected persons are prohibited from directly or indirectly dealing in the company's securities during this period.",
+  "ticker": "TRANSEXPR",
+  "title": "TRANS-NATIONWIDE EXPRESS PLC.-ANNOUNCEMENT OF CLOSED PERIOD FOR 2026 AUDITED RESULTS"
+ },
+ "50": {
+  "category": "Director Dealing",
+  "date": "2026-12-23",
+  "first_seen": "2026-12-24T00:42:55+01:00",
+  "id": "50",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/50_Notification_of_Insider_Dealing_-_DEVAKUMAR_VICTOR_GNANADOSS_EDWIN_-_NGX_approved.pdf",
+  "summary": "* Non-Executive Director Devakumar Victor Gnanadoss Edwin purchased 1,000,000 ordinary shares of Dangote Cement PLC.\n* The transaction took place on 21 December 2026 in Lagos at a price of ₦1,071 per share.",
+  "ticker": "DANGCEM",
+  "title": "DANGOTE CEMENT PLC DIRECTORSDEALINGS"
+ },
  "60": {
   "category": "Earnings Forecast",
   "date": "2026-12-09",

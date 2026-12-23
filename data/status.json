@@ -1,19 +1,18 @@
 {
- "run_at": "2026-12-23T00:48:33+01:00",
+ "run_at": "2026-12-24T00:42:53+01:00",
  "steps": {
   "disclosures": {
    "backfilled_tickers": 0,
-   "new": 5,
+   "new": 4,
    "new_ids": [
-    "48537",
-    "48535",
-    "105",
-    "48533",
-    "48532"
+    "48542",
+    "48541",
+    "50",
+    "48540"
    ],
    "ok": true,
-   "seconds": 0.3,
-   "total": 530
+   "seconds": 0.2,
+   "total": 534
   },
   "fundamentals": {
    "missing": [
@@ -37,24 +36,24 @@
    ],
    "ok": true,
    "rows": 124,
-   "seconds": 0.4
+   "seconds": 0.6
   },
   "fx": {
    "ok": true,
    "rates": {
-    "CNY/NGN": "₦208.53",
-    "EUR/NGN": "₦1495.51",
-    "GBP/NGN": "₦1,788.65",
-    "USD/NGN": "₦1398.59"
+    "CNY/NGN": "₦208.83",
+    "EUR/NGN": "₦1494.71",
+    "GBP/NGN": "₦1,786.04",
+    "USD/NGN": "₦1399.94"
    },
    "rows": 1,
    "seconds": 0.1
   },
   "market_wrap": {
-   "note": "No market wrap published yet for 2026-12-23",
+   "note": "No market wrap published yet for 2026-12-24",
    "ok": true,
    "rows": 0,
-   "seconds": 1.0
+   "seconds": 0.9
   },
   "prices": {
    "missing": [
@@ -65,11 +64,11 @@
    "seconds": 0.4
   },
   "profiles": {
-   "due": 0,
+   "due": 141,
    "failed": [],
-   "fetched": 0,
+   "fetched": 141,
    "ok": true,
-   "seconds": 0.0
+   "seconds": 227.3
   },
   "results": {
    "ok": true,
@@ -77,7 +76,7 @@
    "seconds": 0.0
   },
   "swing_screen": {
-   "candidates": 3,
+   "candidates": 1,
    "ok": true,
    "scored": 141,
    "seconds": 0.1
