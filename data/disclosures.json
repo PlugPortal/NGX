@@ -169,6 +169,16 @@
   "ticker": "UACN",
   "title": "UAC  OF NIGERIA PLC DIRECTORSDEALINGS"
  },
+ "176": {
+  "category": "Director Dealing",
+  "date": "2026-12-24",
+  "first_seen": "2026-12-25T00:26:43+01:00",
+  "id": "176",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/176_NOTICE_OF_INSIDER_DEALING-PURCHASE-AKINWUNMI_AYODELE_24-12-26.pdf",
+  "summary": "- **Insider Share Purchase:** Chief Economist, Research, Akinwunmi Ayodele Samuel, purchased 87,713 ordinary shares of United Capital Plc.\n- **Transaction Details:** The shares were acquired at a price of N16.85 per share on December 23, 2026, in Nigeria.",
+  "ticker": "UCAP",
+  "title": "UNITED CAPITAL PLC DIRECTORSDEALINGS"
+ },
  "186": {
   "category": "Earnings Forecast",
   "date": "2026-10-30",
@@ -4918,6 +4928,36 @@
   "summary": "* Trans-Nationwide Express PLC has announced a closed period for trading in its shares in compliance with the rules of the Nigerian Exchange Limited.\n* The closed period will commence on Friday, January 1, 2027.\n* Trading restrictions will remain in place until twenty-four (24) hours after the release of the company's audited financial results for the year ending December 31, 2026.\n* Insiders and their connected persons are prohibited from directly or indirectly dealing in the company's securities during this period.",
   "ticker": "TRANSEXPR",
   "title": "TRANS-NATIONWIDE EXPRESS PLC.-ANNOUNCEMENT OF CLOSED PERIOD FOR 2026 AUDITED RESULTS"
+ },
+ "48545": {
+  "category": "Board Meeting",
+  "date": "2026-12-24",
+  "first_seen": "2026-12-25T00:26:43+01:00",
+  "id": "48545",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48545_SEPLAT_ENERGY_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+  "summary": "* The Board of Directors of Seplat Energy will meet on Friday, 26th February 2027 to discuss the Full Year 2026 Audited Financial Results.\n* A closed period for trading in the company's shares will commence on Thursday, 31st December 2026.\n* The trading restriction will end 24 hours after the release of the Full Year 2026 Audited Financial Results, applying to all insiders and connected persons.",
+  "ticker": "SEPLAT",
+  "title": "SEPLAT ENERGY PLC- NOTICES OF BOARD MEETING (BM) - NOTICE"
+ },
+ "48547": {
+  "category": "Corporate Action",
+  "date": "2026-12-24",
+  "first_seen": "2026-12-25T00:26:43+01:00",
+  "id": "48547",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48547_VERITAS_KAPITAL_ASSURANCE_PLC-VKAP_APPOINTMENT_OF_DIRECTORS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Veritas Kapital Assurance Plc announced the proposed appointments of three new Non-Executive Directors: Prof. Fatima Waziri-Azi, Mrs. Kenechi Ezezika, and Ms. Karen Falade, effective January 28, 2027.\n* The appointments received a No-Objection from the National Insurance Commission (NAICOM), and remain subject to final NAICOM approval and shareholder ratification at the next Annual General Meeting.",
+  "ticker": "VERITASKAP",
+  "title": "VERITAS KAPITAL ASSURANCE PLC-VKAP APPOINTMENT OF DIRECTORS"
+ },
+ "48548": {
+  "category": "Corporate Action",
+  "date": "2026-12-24",
+  "first_seen": "2026-12-25T00:26:43+01:00",
+  "id": "48548",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48548_AVA_CAPITAL_PLC-NOTIFICATION_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* AVA Capital Plc has announced the commencement of a closed period for trading in its shares, starting on 1st January 2027.\n* The closed period will remain in effect until 24 hours after the Audited Financial Statements for the financial year ending 31st December 2026 are uploaded to the NGX Issuers' Portal.\n* During this period, all insiders and connected persons are prohibited from dealing, directly or indirectly, in the company's securities.",
+  "ticker": "AVACAP",
+  "title": "AVA CAPITAL PLC-NOTIFICATION OF CLOSED PERIOD"
  },
  "50": {
   "category": "Director Dealing",

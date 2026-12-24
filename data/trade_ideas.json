@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T23:44:32+01:00",
+ "generated": "2026-12-25T00:26:44+01:00",
  "ideas": [
   {
    "facts": {
@@ -13,7 +13,13 @@
      "summary": "• 9M 2026 | Unaudited\n• Revenue: ₦3,776.1bn | PAT: ₦355.56bn | EPS: 580.72k | Equity: ₦2,419.5bn | Assets: ₦8,178.6bn\n• Gross profit increased 35% YoY to ₦1,623.8bn, driven by stronger realised hydrocarbon prices and increased production.\n• Total tax expense of ₦987.1bn reflects an effective tax rate of 74%, lower than the prior year due to the PIA conversion of onshore assets.",
      "title": "SEPLAT ENERGY PLC- QUARTER 3 - FINANCIAL STATEMENT FOR 2026"
     },
-    "meetings_90d": [],
+    "meetings_90d": [
+     {
+      "date": "2026-12-24",
+      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48545_SEPLAT_ENERGY_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+      "title": "SEPLAT ENERGY PLC- NOTICES OF BOARD MEETING (BM) - NOTICE"
+     }
+    ],
     "sales_basis": "no comparable periods",
     "sales_growth_pct": null
    },
@@ -36,8 +42,8 @@
      "price": 15918.6,
      "range_position_pct": 94.66,
      "rs_rank": 95.0,
-     "volume_vs_avg": 0.93,
-     "vs_20d_avg_pct": -1.3
+     "volume_vs_avg": 0.26,
+     "vs_20d_avg_pct": -0.91
     },
     "risk_per_trade_pct": 1,
     "setup": "Breakout watch",
@@ -49,64 +55,7 @@
    },
    "sector": "OIL AND GAS",
    "ticker": "SEPLAT"
-  },
-  {
-   "facts": {
-    "capital_raises_90d": [],
-    "director_dealings_90d": [
-     {
-      "date": "2026-09-29",
-      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/197_director's_dealings_.pdf",
-      "price": 30.1,
-      "shares": 13132796,
-      "side": "BUY"
-     }
-    ],
-    "eps_basis": "no comparable periods",
-    "eps_growth_pct": null,
-    "last_results": {
-     "date": "2026-10-30",
-     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48279_WEMA_BANK_PLC.-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-     "summary": "• 9 Months ended 30 September 2026 | Unaudited\n• Revenue: ₦673.24bn | PAT: ₦219.84bn | EPS: 730.63k | Equity: ₦790.13bn | Assets: ₦7.43tn\n• Interest income grew to ₦543.56bn for the 9-month period, while deposits from customers increased to ₦3.86tn as of 30 September 2026.\n\n• FY 2025 | Unaudited\n• Revenue: ₦660.59bn | PAT: ₦194.46bn | EPS: 712.80k | Equity: ₦620.47bn | Assets: ₦5.07tn\n• Net interest income for the full year 2025 stood at ₦361.01bn against total interest expenses of ₦214.26bn.",
-     "title": "WEMA BANK PLC.- QUARTER 3 - FINANCIAL STATEMENT FOR 2026"
-    },
-    "meetings_90d": [],
-    "sales_basis": "no comparable periods",
-    "sales_growth_pct": null
-   },
-   "name": "Wema Bank Plc",
-   "passed": 9,
-   "plan": {
-    "entry": 34.0,
-    "entry_low": 32.98,
-    "entry_text": "Entry zone ₦32.98 – ₦34.00",
-    "notes": [],
-    "price_action": {
-     "below_52w_high_pct": 5.56,
-     "chg_1d": 0.29,
-     "chg_1y": 84.78,
-     "chg_30d": 3.03,
-     "chg_7d": 0.89,
-     "chg_ytd": 66.67,
-     "high_52w": 36.0,
-     "low_52w": 18.1,
-     "price": 34.0,
-     "range_position_pct": 88.83,
-     "rs_rank": 81.43,
-     "volume_vs_avg": 2.37,
-     "vs_20d_avg_pct": 1.83
-    },
-    "risk_per_trade_pct": 1,
-    "setup": "Pullback in uptrend",
-    "shares_per_1m_capital": 3676,
-    "stop": 31.28,
-    "stop_pct": 8,
-    "target_2r": 39.44,
-    "target_3r": 42.16
-   },
-   "sector": "FINANCIAL SERVICES",
-   "ticker": "WEMABANK"
   }
  ],
- "week_of": "2026-12-14"
+ "week_of": "2026-12-21"
 }
