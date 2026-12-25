@@ -1,7 +1,8 @@
 {
- "run_at": "2026-12-24T23:26:44",
+ "run_at": "2026-12-25T23:25:35",
  "candidates": [
-  "SEPLAT"
+  "SEPLAT",
+  "DANGCEM"
  ],
  "criteria": {
   "min_price": 2.0,

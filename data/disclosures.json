@@ -4959,6 +4959,26 @@
   "ticker": "AVACAP",
   "title": "AVA CAPITAL PLC-NOTIFICATION OF CLOSED PERIOD"
  },
+ "48549": {
+  "category": "Corporate Action",
+  "date": "2026-12-25",
+  "first_seen": "2026-12-26T00:25:35+01:00",
+  "id": "48549",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48549_BRICLINKS_AFRICA_PLC-NOTICE_OF_CHANGE_OF_REGISTRAR_NGX_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "summary": "* Briclinks Africa Plc has appointed Cordros Registrars Limited as its new Share Registration and Data Management Service Provider, effective 23 December 2026.\n* Cordros Registrars Limited replaces the former registrars, Africa Prudential Registrars Plc.\n* The change is aimed at enhancing operational efficiency, improving shareholder service delivery, and ensuring regulatory compliance.",
+  "ticker": "BAPLC",
+  "title": "BRICLINKS AFRICA PLC-NOTICE OF CHANGE OF REGISTRAR NGX"
+ },
+ "48550": {
+  "category": "Financial Results",
+  "date": "2026-12-25",
+  "first_seen": "2026-12-26T00:25:35+01:00",
+  "id": "48550",
+  "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48550_VITAFOAM_NIGERIA_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+  "summary": "",
+  "ticker": "VITAFOAM",
+  "title": "VITAFOAM NIGERIA PLC- QUARTER 5 - FINANCIAL STATEMENT FOR 2026"
+ },
  "50": {
   "category": "Director Dealing",
   "date": "2026-12-23",
