@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "30 19 * * 1-5"
   workflow_dispatch:
+    inputs:
+      date:
+        description: "Trading day to rebuild (YYYY-MM-DD). Leave blank for the latest session."
+        required: false
+        default: ""
 
 concurrency:
   group: ngx-repo-writes
@@ -32,6 +37,7 @@ jobs:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_PAGE_ID: ${{ secrets.NOTION_PAGE_ID }}
           PUSH_TO_NOTION: ${{ vars.PUSH_TO_NOTION }}
+          NGX_DATE: ${{ inputs.date }}
         run: python ngx_daily.py
 
       - name: Commit digest

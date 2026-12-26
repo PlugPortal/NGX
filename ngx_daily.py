@@ -38,6 +38,7 @@ import requests
 
 import ngx_sources as src
 import ngx_digest
+import ngx_wrap_html
 
 # --------------------------------------------------------------------------- #
 # Configuration
@@ -47,14 +48,39 @@ WAT = ZoneInfo("Africa/Lagos")
 
 OUTPUT_DIR = "output"
 
+# GitHub often starts scheduled jobs hours late. A run that lands after
+# midnight in Lagos still belongs to the previous trading day, so any run
+# before this hour (WAT) looks back one day, skipping weekends.
+LATE_RUN_CUTOFF_HOUR = 10
+
 
 # --------------------------------------------------------------------------- #
 # Scraping (shared parsers live in ngx_sources.py)
 # --------------------------------------------------------------------------- #
 
-def today_str() -> str:
+def trading_date() -> dt.date:
+    """The NGX session this run covers.
+
+    NGX_DATE=YYYY-MM-DD overrides it (for re-running a missed day by hand).
+    Otherwise a run before LATE_RUN_CUTOFF_HOUR WAT covers the previous
+    weekday, because GitHub's scheduler can start the evening job after
+    midnight Lagos time.
+    """
+    override = os.environ.get("NGX_DATE", "").strip()
+    if override:
+        return dt.date.fromisoformat(override)
+    now = dt.datetime.now(WAT)
+    day = now.date()
+    if now.hour < LATE_RUN_CUTOFF_HOUR:
+        day -= dt.timedelta(days=1)
+        while day.weekday() >= 5:  # Saturday/Sunday
+            day -= dt.timedelta(days=1)
+    return day
+
+
+def today_str(day: dt.date | None = None) -> str:
     """NGX trading date in '25 Jun 2026' style, used in the digest title."""
-    return dt.datetime.now(WAT).strftime("%-d %b %Y")
+    return (day or trading_date()).strftime("%-d %b %Y")
 
 
 def todays_disclosures(today: dt.date) -> list[dict]:
@@ -88,9 +114,9 @@ def company_names() -> dict[str, str]:
 # Output
 # --------------------------------------------------------------------------- #
 
-def write_markdown(date_label: str, content: str) -> str:
+def write_markdown(date_label: str, content: str, day: dt.date | None = None) -> str:
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    fname = dt.datetime.now(WAT).strftime("%Y-%m-%d")
+    fname = (day or trading_date()).strftime("%Y-%m-%d")
     path = os.path.join(OUTPUT_DIR, f"ngx-digest-{fname}.md")
     with open(path, "w", encoding="utf-8") as f:
         f.write(f"# NGX Daily Digest — {date_label}\n\n")
@@ -144,10 +170,9 @@ def push_to_notion(date_label: str, content: str) -> None:
 # --------------------------------------------------------------------------- #
 
 def main() -> int:
-    date_label = today_str()
+    today = trading_date()
+    date_label = today_str(today)
     print(f"NGX daily run for {date_label}")
-
-    today = dt.datetime.now(WAT).date()
 
     print("Fetching disclosures...")
     disclosures = todays_disclosures(today)
@@ -164,8 +189,18 @@ def main() -> int:
 
     formatted = ngx_digest.build(disclosures, market["wrap"], market["fx"], company_names())
 
-    path = write_markdown(date_label, formatted)
+    path = write_markdown(date_label, formatted, today)
     print(f"Wrote {path}")
+
+    # Website version, picked up by the Zapier workflow that saves a WordPress draft.
+    try:
+        post = ngx_wrap_html.build(today, disclosures, market["wrap"], market["fx"], company_names())
+        for name in (f"ngx-wrap-{today:%Y-%m-%d}.json", "ngx-wrap-latest.json"):
+            with open(os.path.join(OUTPUT_DIR, name), "w", encoding="utf-8") as f:
+                json.dump(post, f, ensure_ascii=False, indent=1)
+        print(f"Wrote website draft for {post['date']}: {post['title']}")
+    except Exception as e:  # never let the website version break the digest
+        print(f"  website draft failed: {e}")
 
     if os.environ.get("PUSH_TO_NOTION") == "1":
         push_to_notion(date_label, formatted)
