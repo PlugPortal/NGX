@@ -131,7 +131,7 @@ def build(day: dt.date, disclosures: list[dict], wrap: dict, fx: dict, names: di
             total = p.get("total") or (p["shares"] * p["price"] if p.get("shares") and p.get("price") else None)
             rows.append([
                 (_e(d["ticker"]), ""),
-                (_e(p.get("who") or company(d["ticker"], d.get("title", ""))), ""),
+                (_e((p.get("who") or "Not named in filing").strip(" ,;")), ""),
                 (side[0], side[1]),
                 (f"{p['shares']:,}" if p.get("shares") else "—", "ps-num"),
                 (f"₦{p['price']:,.2f}" if p.get("price") else "—", "ps-num"),
