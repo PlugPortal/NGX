@@ -1,13 +1,10 @@
 {
- "run_at": "2026-12-26T00:25:33+01:00",
+ "run_at": "2026-12-29T03:22:36+01:00",
  "steps": {
   "disclosures": {
    "backfilled_tickers": 0,
-   "new": 2,
-   "new_ids": [
-    "48550",
-    "48549"
-   ],
+   "new": 0,
+   "new_ids": [],
    "ok": true,
    "seconds": 0.2,
    "total": 540
@@ -34,7 +31,7 @@
    ],
    "ok": true,
    "rows": 124,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   "fx": {
    "ok": true,
@@ -48,10 +45,10 @@
    "seconds": 0.2
   },
   "market_wrap": {
-   "note": "No market wrap published yet for 2026-12-26",
+   "note": "No market wrap published yet for 2026-12-29",
    "ok": true,
    "rows": 0,
-   "seconds": 0.9
+   "seconds": 1.7
   },
   "prices": {
    "missing": [
@@ -59,7 +56,7 @@
    ],
    "ok": true,
    "rows": 140,
-   "seconds": 0.4
+   "seconds": 0.6
   },
   "profiles": {
    "due": 0,
