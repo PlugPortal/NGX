@@ -1,8 +1,8 @@
 {
  "ABBEYBANK": {
-  "chg_1y": 9.4,
-  "chg_30d": -5.88,
-  "chg_ytd": 0.0,
+  "chg_1y": 6.25,
+  "chg_30d": -2.86,
+  "chg_ytd": 6.25,
   "high_52w": 16.35,
   "low_52w": 5.4,
   "peers": [
@@ -14,14 +14,14 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "ABBEYBANK",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ABCTRANS": {
-  "chg_1y": 68.25,
-  "chg_30d": -7.02,
+  "chg_1y": 35.9,
+  "chg_30d": -4.5,
   "chg_ytd": 29.27,
   "high_52w": 9.08,
-  "low_52w": 3.15,
+  "low_52w": 3.82,
   "peers": [
    "TRANSCOHOT",
    "NAHCO",
@@ -31,7 +31,7 @@
   ],
   "sector": "SERVICES",
   "ticker": "ABCTRANS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ACADEMY": {
   "chg_1y": -38.36,
@@ -48,16 +48,16 @@
   ],
   "sector": "SERVICES",
   "ticker": "ACADEMY",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ACCESSCORP": {
-  "chg_1y": 14.63,
-  "chg_30d": -10.65,
-  "chg_ytd": 11.9,
+  "chg_1y": 18.5,
+  "chg_30d": -1.94,
+  "chg_ytd": 20.48,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 36.0,
-  "low_52w": 20.5,
+  "low_52w": 21.0,
   "peers": [
    "FIRSTHOLDCO",
    "ZENITHBANK",
@@ -73,7 +73,7 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "ACCESSCORP",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "AFRINSURE": {
   "chg_1y": 0.0,
@@ -90,12 +90,12 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "AFRINSURE",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "AFRIPRUD": {
-  "chg_1y": -19.12,
-  "chg_30d": 1.85,
-  "chg_ytd": -25.68,
+  "chg_1y": -19.71,
+  "chg_30d": -4.27,
+  "chg_ytd": -24.32,
   "high_52w": 19.25,
   "low_52w": 10.0,
   "peers": [
@@ -107,7 +107,7 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "AFRIPRUD",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "AFROMEDIA": {
   "chg_1y": 0.0,
@@ -124,12 +124,12 @@
   ],
   "sector": "SERVICES",
   "ticker": "AFROMEDIA",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "AIICO": {
-  "chg_1y": -5.85,
-  "chg_30d": -6.33,
-  "chg_ytd": -2.37,
+  "chg_1y": 8.29,
+  "chg_30d": -1.01,
+  "chg_ytd": 3.43,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 5.21,
@@ -149,7 +149,7 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "AIICO",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "AIRTELAFRI": {
   "chg_1y": 175.69,
@@ -174,10 +174,10 @@
   },
   "sector": "ICT",
   "ticker": "AIRTELAFRI",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ALEX": {
-  "chg_1y": -26.94,
+  "chg_1y": -49.75,
   "chg_30d": 0.0,
   "chg_ytd": -54.27,
   "high_52w": 24.1,
@@ -189,12 +189,12 @@
   ],
   "sector": "NATURAL RESOURCES",
   "ticker": "ALEX",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ARADEL": {
-  "chg_1y": 49.95,
-  "chg_30d": -12.59,
-  "chg_ytd": 52.16,
+  "chg_1y": 53.4,
+  "chg_30d": -10.04,
+  "chg_ytd": 55.67,
   "high_52w": 2024.0,
   "low_52w": 670.0,
   "peers": [
@@ -206,11 +206,11 @@
   ],
   "sector": "OIL AND GAS",
   "ticker": "ARADEL",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "AUSTINLAZ": {
-  "chg_1y": -16.98,
-  "chg_30d": -10.2,
+  "chg_1y": -43.15,
+  "chg_30d": -1.79,
   "chg_ytd": -48.24,
   "high_52w": 5.94,
   "low_52w": 1.99,
@@ -223,11 +223,11 @@
   ],
   "sector": "INDUSTRIAL GOODS",
   "ticker": "AUSTINLAZ",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "AVACAP": {
   "chg_1y": null,
-  "chg_30d": 11.69,
+  "chg_30d": 18.29,
   "chg_ytd": null,
   "high_52w": 11.95,
   "low_52w": 4.45,
@@ -240,7 +240,7 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "AVACAP",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "AVAIF": {
   "chg_1y": null,
@@ -257,7 +257,7 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "AVAIF",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "BAPLC": {
   "chg_1y": 0.0,
@@ -274,14 +274,14 @@
   ],
   "sector": "ICT",
   "ticker": "BAPLC",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "BERGER": {
-  "chg_1y": 234.7,
+  "chg_1y": 226.89,
   "chg_30d": 0.0,
   "chg_ytd": 206.46,
   "high_52w": 168.95,
-  "low_52w": 43.95,
+  "low_52w": 45.0,
   "peers": [
    "DANGCEM",
    "BUACEMENT",
@@ -291,7 +291,7 @@
   ],
   "sector": "INDUSTRIAL GOODS",
   "ticker": "BERGER",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "BETAGLAS": {
   "chg_1y": 38.24,
@@ -308,12 +308,12 @@
   ],
   "sector": "INDUSTRIAL GOODS",
   "ticker": "BETAGLAS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "BUACEMENT": {
-  "chg_1y": 60.92,
-  "chg_30d": -6.04,
-  "chg_ytd": 56.86,
+  "chg_1y": 62.46,
+  "chg_30d": -2.68,
+  "chg_ytd": 62.46,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 460.0,
@@ -333,16 +333,16 @@
   },
   "sector": "INDUSTRIAL GOODS",
   "ticker": "BUACEMENT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "BUAFOODS": {
-  "chg_1y": 3.6,
+  "chg_1y": -3.6,
   "chg_30d": 0.0,
   "chg_ytd": -4.79,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 967.0,
-  "low_52w": 734.2,
+  "low_52w": 760.6,
   "peers": [
    "NESTLE",
    "NB",
@@ -358,12 +358,12 @@
   },
   "sector": "CONSUMER GOODS",
   "ticker": "BUAFOODS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CADBURY": {
-  "chg_1y": -4.36,
-  "chg_30d": -9.09,
-  "chg_ytd": -4.84,
+  "chg_1y": 0.17,
+  "chg_30d": -4.31,
+  "chg_ytd": 0.17,
   "high_52w": 75.25,
   "low_52w": 53.0,
   "peers": [
@@ -375,10 +375,10 @@
   ],
   "sector": "CONSUMER GOODS",
   "ticker": "CADBURY",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CAP": {
-  "chg_1y": 48.65,
+  "chg_1y": 59.42,
   "chg_30d": 0.0,
   "chg_ytd": 59.42,
   "high_52w": 233.7,
@@ -392,12 +392,12 @@
   ],
   "sector": "INDUSTRIAL GOODS",
   "ticker": "CAP",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CAVERTON": {
-  "chg_1y": -22.64,
-  "chg_30d": -10.87,
-  "chg_ytd": -24.07,
+  "chg_1y": -21.3,
+  "chg_30d": 6.25,
+  "chg_ytd": -21.3,
   "high_52w": 8.45,
   "low_52w": 3.05,
   "peers": [
@@ -409,12 +409,12 @@
   ],
   "sector": "SERVICES",
   "ticker": "CAVERTON",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CHAMPION": {
-  "chg_1y": -46.57,
-  "chg_30d": -20.8,
-  "chg_ytd": -36.07,
+  "chg_1y": -34.64,
+  "chg_30d": -12.86,
+  "chg_ytd": -34.64,
   "high_52w": 21.15,
   "low_52w": 8.0,
   "peers": [
@@ -426,12 +426,12 @@
   ],
   "sector": "CONSUMER GOODS",
   "ticker": "CHAMPION",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CHAMS": {
-  "chg_1y": -14.53,
-  "chg_30d": 0.0,
-  "chg_ytd": -23.08,
+  "chg_1y": -15.3,
+  "chg_30d": 3.33,
+  "chg_ytd": -20.51,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 5.45,
@@ -451,7 +451,7 @@
   },
   "sector": "ICT",
   "ticker": "CHAMS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CHELLARAM": {
   "chg_1y": -11.36,
@@ -468,12 +468,12 @@
   ],
   "sector": "CONGLOMERATES",
   "ticker": "CHELLARAM",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CILEASING": {
-  "chg_1y": -20.16,
-  "chg_30d": -2.94,
-  "chg_ytd": -27.74,
+  "chg_1y": -13.6,
+  "chg_30d": 3.85,
+  "chg_ytd": -21.17,
   "high_52w": 8.8,
   "low_52w": 4.7,
   "peers": [
@@ -485,7 +485,7 @@
   ],
   "sector": "SERVICES",
   "ticker": "CILEASING",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CNIF": {
   "chg_1y": 54.3,
@@ -502,14 +502,14 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "CNIF",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CONHALLPLC": {
-  "chg_1y": 61.14,
-  "chg_30d": -5.82,
-  "chg_ytd": 56.68,
+  "chg_1y": 85.06,
+  "chg_30d": 15.33,
+  "chg_ytd": 85.48,
   "high_52w": 9.08,
-  "low_52w": 4.2,
+  "low_52w": 4.25,
   "peers": [
    "FIRSTHOLDCO",
    "ZENITHBANK",
@@ -519,7 +519,7 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "CONHALLPLC",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CONOIL": {
   "chg_1y": 11.11,
@@ -544,12 +544,12 @@
   },
   "sector": "OIL AND GAS",
   "ticker": "CONOIL",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CORNERST": {
-  "chg_1y": -12.78,
-  "chg_30d": 1.0,
-  "chg_ytd": -15.27,
+  "chg_1y": -1.79,
+  "chg_30d": -9.09,
+  "chg_ytd": -7.72,
   "high_52w": 7.3,
   "low_52w": 3.7,
   "peers": [
@@ -561,16 +561,16 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "CORNERST",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CUSTODIAN": {
-  "chg_1y": 74.36,
-  "chg_30d": -1.29,
-  "chg_ytd": 42.33,
+  "chg_1y": 59.17,
+  "chg_30d": 3.32,
+  "chg_ytd": 55.47,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 89.95,
-  "low_52w": 35.1,
+  "low_52w": 38.9,
   "peers": [
    "UACN",
    "TRANSCORP",
@@ -586,12 +586,12 @@
   },
   "sector": "CONGLOMERATES",
   "ticker": "CUSTODIAN",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CUTIX": {
-  "chg_1y": -30.33,
-  "chg_30d": -9.91,
-  "chg_ytd": -32.58,
+  "chg_1y": -24.25,
+  "chg_30d": 4.11,
+  "chg_ytd": -26.45,
   "high_52w": 4.19,
   "low_52w": 2.0,
   "peers": [
@@ -603,12 +603,12 @@
   ],
   "sector": "INDUSTRIAL GOODS",
   "ticker": "CUTIX",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "CWG": {
-  "chg_1y": -1.6,
-  "chg_30d": 1.37,
-  "chg_ytd": 2.78,
+  "chg_1y": 6.67,
+  "chg_30d": 6.96,
+  "chg_ytd": 6.67,
   "high_52w": 25.4,
   "low_52w": 15.6,
   "peers": [
@@ -620,14 +620,14 @@
   ],
   "sector": "ICT",
   "ticker": "CWG",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "DAARCOMM": {
-  "chg_1y": 38.3,
-  "chg_30d": -5.11,
-  "chg_ytd": 39.78,
+  "chg_1y": 47.19,
+  "chg_30d": -6.43,
+  "chg_ytd": 40.86,
   "high_52w": 3.0,
-  "low_52w": 0.87,
+  "low_52w": 0.89,
   "peers": [
    "TRANSCOHOT",
    "NAHCO",
@@ -637,12 +637,12 @@
   ],
   "sector": "SERVICES",
   "ticker": "DAARCOMM",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "DANGCEM": {
-  "chg_1y": 95.2,
-  "chg_30d": -10.0,
-  "chg_ytd": 95.52,
+  "chg_1y": 115.06,
+  "chg_30d": -1.01,
+  "chg_ytd": 115.06,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 1490.0,
@@ -662,12 +662,12 @@
   },
   "sector": "INDUSTRIAL GOODS",
   "ticker": "DANGCEM",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "DANGSUGAR": {
-  "chg_1y": 14.5,
-  "chg_30d": -1.86,
-  "chg_ytd": 14.5,
+  "chg_1y": 13.67,
+  "chg_30d": -0.44,
+  "chg_ytd": 13.67,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 95.8,
@@ -687,7 +687,7 @@
   },
   "sector": "CONSUMER GOODS",
   "ticker": "DANGSUGAR",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "EKOCORP": {
   "chg_1y": 0.0,
@@ -704,12 +704,12 @@
   ],
   "sector": "HEALTHCARE",
   "ticker": "EKOCORP",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ELLAHLAKES": {
-  "chg_1y": -49.81,
-  "chg_30d": -7.75,
-  "chg_ytd": -51.12,
+  "chg_1y": -45.98,
+  "chg_30d": -8.44,
+  "chg_ytd": -47.39,
   "high_52w": 18.35,
   "low_52w": 6.35,
   "peers": [
@@ -721,7 +721,7 @@
   ],
   "sector": "AGRICULTURE",
   "ticker": "ELLAHLAKES",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ENAMELWA": {
   "chg_1y": -18.52,
@@ -738,12 +738,12 @@
   ],
   "sector": "CONSUMER GOODS",
   "ticker": "ENAMELWA",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ETERNA": {
-  "chg_1y": 14.04,
-  "chg_30d": -6.74,
-  "chg_ytd": 14.04,
+  "chg_1y": 25.44,
+  "chg_30d": 2.58,
+  "chg_ytd": 25.44,
   "high_52w": 51.2,
   "low_52w": 27.75,
   "peers": [
@@ -755,16 +755,16 @@
   ],
   "sector": "OIL AND GAS",
   "ticker": "ETERNA",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ETI": {
-  "chg_1y": 78.95,
-  "chg_30d": -9.15,
-  "chg_ytd": 62.29,
+  "chg_1y": 74.17,
+  "chg_30d": 7.49,
+  "chg_ytd": 74.58,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 97.4,
-  "low_52w": 37.9,
+  "low_52w": 41.9,
   "peers": [
    "FIRSTHOLDCO",
    "ZENITHBANK",
@@ -780,10 +780,10 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "ETI",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ETRANZACT": {
-  "chg_1y": 11.11,
+  "chg_1y": 23.35,
   "chg_30d": -9.97,
   "chg_ytd": 23.35,
   "high_52w": 24.05,
@@ -797,14 +797,14 @@
   ],
   "sector": "ICT",
   "ticker": "ETRANZACT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "EUNISELL": {
-  "chg_1y": 136.25,
+  "chg_1y": 78.47,
   "chg_30d": 0.0,
   "chg_ytd": 64.35,
   "high_52w": 210.0,
-  "low_52w": 80.0,
+  "low_52w": 96.7,
   "peers": [
    "TRANSCOHOT",
    "NAHCO",
@@ -814,12 +814,12 @@
   ],
   "sector": "SERVICES",
   "ticker": "EUNISELL",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "FCMB": {
-  "chg_1y": 17.06,
-  "chg_30d": 12.79,
-  "chg_ytd": 2.49,
+  "chg_1y": 13.57,
+  "chg_30d": -5.64,
+  "chg_ytd": 4.15,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 14.5,
@@ -839,12 +839,12 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "FCMB",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "FIDELITYBK": {
-  "chg_1y": 4.99,
-  "chg_30d": -16.14,
-  "chg_ytd": 5.26,
+  "chg_1y": 5.79,
+  "chg_30d": -8.64,
+  "chg_ytd": 5.79,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 24.95,
@@ -864,16 +864,16 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "FIDELITYBK",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "FIDSON": {
-  "chg_1y": 86.05,
-  "chg_30d": -12.85,
-  "chg_ytd": 59.68,
+  "chg_1y": 87.5,
+  "chg_30d": 0.0,
+  "chg_ytd": 79.64,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 136.5,
-  "low_52w": 43.0,
+  "low_52w": 46.9,
   "peers": [
    "MECURE",
    "MAYBAKER",
@@ -889,12 +889,12 @@
   },
   "sector": "HEALTHCARE",
   "ticker": "FIDSON",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "FIRSTHOLDCO": {
-  "chg_1y": 119.57,
-  "chg_30d": -3.99,
-  "chg_ytd": 110.86,
+  "chg_1y": 127.7,
+  "chg_30d": -1.75,
+  "chg_ytd": 111.06,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 165.0,
@@ -914,12 +914,12 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "FIRSTHOLDCO",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "FTGINSURE": {
-  "chg_1y": 640.0,
-  "chg_30d": -17.78,
-  "chg_ytd": 640.0,
+  "chg_1y": 650.0,
+  "chg_30d": -5.66,
+  "chg_ytd": 650.0,
   "high_52w": 3.57,
   "low_52w": 0.2,
   "peers": [
@@ -931,14 +931,14 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "FTGINSURE",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "FTNCOCOA": {
-  "chg_1y": 26.87,
-  "chg_30d": -8.46,
-  "chg_ytd": 19.0,
+  "chg_1y": 36.33,
+  "chg_30d": 1.98,
+  "chg_ytd": 33.6,
   "high_52w": 11.95,
-  "low_52w": 4.55,
+  "low_52w": 4.9,
   "peers": [
    "PRESCO",
    "OKOMUOIL",
@@ -948,7 +948,7 @@
   ],
   "sector": "AGRICULTURE",
   "ticker": "FTNCOCOA",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "GEREGU": {
   "chg_1y": -27.67,
@@ -969,7 +969,7 @@
   },
   "sector": "UTILITIES",
   "ticker": "GEREGU",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "GOLDBREW": {
   "chg_1y": 0.0,
@@ -986,16 +986,16 @@
   ],
   "sector": "CONSUMER GOODS",
   "ticker": "GOLDBREW",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "GTCO": {
-  "chg_1y": 22.02,
-  "chg_30d": -5.7,
-  "chg_ytd": 18.52,
+  "chg_1y": 25.16,
+  "chg_30d": -0.7,
+  "chg_ytd": 25.58,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 156.95,
-  "low_52w": 88.0,
+  "low_52w": 90.0,
   "peers": [
    "FIRSTHOLDCO",
    "ZENITHBANK",
@@ -1011,12 +1011,12 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "GTCO",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "GUINEAINS": {
-  "chg_1y": -25.66,
-  "chg_30d": -11.58,
-  "chg_ytd": -36.84,
+  "chg_1y": -37.12,
+  "chg_30d": 1.22,
+  "chg_ytd": -37.59,
   "high_52w": 1.72,
   "low_52w": 0.66,
   "peers": [
@@ -1028,16 +1028,16 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "GUINEAINS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "GUINNESS": {
-  "chg_1y": 38.04,
+  "chg_1y": 14.29,
   "chg_30d": -3.87,
   "chg_ytd": 14.29,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 499.0,
-  "low_52w": 289.7,
+  "low_52w": 315.0,
   "peers": [
    "BUAFOODS",
    "NESTLE",
@@ -1053,16 +1053,16 @@
   },
   "sector": "CONSUMER GOODS",
   "ticker": "GUINNESS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "HBMNG": {
-  "chg_1y": 142.03,
-  "chg_30d": -6.91,
-  "chg_ytd": 139.33,
+  "chg_1y": 153.68,
+  "chg_30d": 1.47,
+  "chg_ytd": 156.51,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 389.9,
-  "low_52w": 133.0,
+  "low_52w": 134.0,
   "peers": [
    "DANGCEM",
    "BUACEMENT",
@@ -1078,12 +1078,12 @@
   },
   "sector": "INDUSTRIAL GOODS",
   "ticker": "HBMNG",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "HMCALL": {
-  "chg_1y": -32.33,
-  "chg_30d": -10.0,
-  "chg_ytd": -32.5,
+  "chg_1y": -34.5,
+  "chg_30d": -15.48,
+  "chg_ytd": -34.5,
   "high_52w": 4.69,
   "low_52w": 2.5,
   "peers": [
@@ -1095,12 +1095,12 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "HMCALL",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "HONYFLOUR": {
-  "chg_1y": 85.92,
-  "chg_30d": -11.05,
-  "chg_ytd": 50.68,
+  "chg_1y": 62.7,
+  "chg_30d": -1.55,
+  "chg_ytd": 59.36,
   "high_52w": 39.8,
   "low_52w": 14.0,
   "peers": [
@@ -1112,11 +1112,11 @@
   ],
   "sector": "CONSUMER GOODS",
   "ticker": "HONYFLOUR",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "IKEJAHOTEL": {
-  "chg_1y": 23.17,
-  "chg_30d": -3.34,
+  "chg_1y": 0.24,
+  "chg_30d": -2.33,
   "chg_ytd": 0.24,
   "high_52w": 48.4,
   "low_52w": 30.3,
@@ -1129,11 +1129,11 @@
   ],
   "sector": "SERVICES",
   "ticker": "IKEJAHOTEL",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "IMG": {
-  "chg_1y": -10.49,
-  "chg_30d": 3.57,
+  "chg_1y": -9.37,
+  "chg_30d": -5.84,
   "chg_ytd": -9.37,
   "high_52w": 47.0,
   "low_52w": 27.65,
@@ -1144,7 +1144,7 @@
   ],
   "sector": "NATURAL RESOURCES",
   "ticker": "IMG",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "INFINITY": {
   "chg_1y": 60.71,
@@ -1161,15 +1161,15 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "INFINITY",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "INTBREW": {
-  "chg_1y": -33.6,
-  "chg_30d": -17.82,
-  "chg_ytd": -40.71,
+  "chg_1y": -34.81,
+  "chg_30d": 5.52,
+  "chg_ytd": -31.79,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
-  "high_52w": 15.95,
+  "high_52w": 15.5,
   "low_52w": 7.85,
   "peers": [
    "BUAFOODS",
@@ -1186,12 +1186,12 @@
   },
   "sector": "CONSUMER GOODS",
   "ticker": "INTBREW",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "INTENEGINS": {
-  "chg_1y": 11.24,
-  "chg_30d": 38.5,
-  "chg_ytd": 10.8,
+  "chg_1y": 53.48,
+  "chg_30d": 88.77,
+  "chg_ytd": 41.2,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 9.64,
@@ -1211,12 +1211,12 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "INTENEGINS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "JAIZBANK": {
-  "chg_1y": 72.79,
-  "chg_30d": 15.11,
-  "chg_ytd": 75.82,
+  "chg_1y": 87.5,
+  "chg_30d": 27.94,
+  "chg_ytd": 91.21,
   "high_52w": 15.43,
   "low_52w": 4.5,
   "peers": [
@@ -1228,12 +1228,12 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "JAIZBANK",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "JAPAULGOLD": {
-  "chg_1y": -6.97,
-  "chg_30d": -7.72,
-  "chg_ytd": -1.73,
+  "chg_1y": 4.76,
+  "chg_30d": -3.2,
+  "chg_ytd": 4.76,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 4.49,
@@ -1253,14 +1253,14 @@
   },
   "sector": "OIL AND GAS",
   "ticker": "JAPAULGOLD",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "JBERGER": {
-  "chg_1y": 101.29,
-  "chg_30d": -9.97,
+  "chg_1y": 83.0,
+  "chg_30d": 0.0,
   "chg_ytd": 83.0,
   "high_52w": 315.0,
-  "low_52w": 139.0,
+  "low_52w": 152.9,
   "peers": [
    "NREIT",
    "NIDF",
@@ -1270,7 +1270,7 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "JBERGER",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "JOHNHOLT": {
   "chg_1y": 47.96,
@@ -1287,7 +1287,7 @@
   ],
   "sector": "CONGLOMERATES",
   "ticker": "JOHNHOLT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "JULI": {
   "chg_1y": -18.73,
@@ -1304,12 +1304,12 @@
   ],
   "sector": "SERVICES",
   "ticker": "JULI",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "LASACO": {
-  "chg_1y": -30.0,
-  "chg_30d": 2.34,
-  "chg_ytd": -28.57,
+  "chg_1y": -29.84,
+  "chg_30d": -5.43,
+  "chg_ytd": -28.98,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 2.99,
@@ -1329,12 +1329,12 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "LASACO",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "LEARNAFRCA": {
-  "chg_1y": 12.7,
-  "chg_30d": -7.79,
-  "chg_ytd": 8.4,
+  "chg_1y": 29.01,
+  "chg_30d": 18.18,
+  "chg_ytd": 29.01,
   "high_52w": 14.35,
   "low_52w": 5.95,
   "peers": [
@@ -1346,12 +1346,12 @@
   ],
   "sector": "SERVICES",
   "ticker": "LEARNAFRCA",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "LEGENDINT": {
-  "chg_1y": -36.04,
-  "chg_30d": -1.39,
-  "chg_ytd": -32.89,
+  "chg_1y": -31.3,
+  "chg_30d": 10.77,
+  "chg_ytd": -31.95,
   "high_52w": 8.77,
   "low_52w": 2.7,
   "peers": [
@@ -1363,12 +1363,12 @@
   ],
   "sector": "ICT",
   "ticker": "LEGENDINT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "LINKASSURE": {
-  "chg_1y": -4.38,
-  "chg_30d": 0.0,
-  "chg_ytd": -14.04,
+  "chg_1y": 4.29,
+  "chg_30d": -2.86,
+  "chg_ytd": -4.49,
   "high_52w": 2.05,
   "low_52w": 1.38,
   "peers": [
@@ -1380,14 +1380,14 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "LINKASSURE",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "LIVESTOCK": {
-  "chg_1y": 62.4,
-  "chg_30d": -25.91,
-  "chg_ytd": 67.77,
+  "chg_1y": 55.37,
+  "chg_30d": -12.56,
+  "chg_ytd": 55.37,
   "high_52w": 20.45,
-  "low_52w": 5.65,
+  "low_52w": 5.85,
   "peers": [
    "PRESCO",
    "OKOMUOIL",
@@ -1397,10 +1397,10 @@
   ],
   "sector": "AGRICULTURE",
   "ticker": "LIVESTOCK",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "LIVINGTRUST": {
-  "chg_1y": -29.07,
+  "chg_1y": -28.65,
   "chg_30d": -18.67,
   "chg_ytd": -29.28,
   "high_52w": 6.55,
@@ -1414,12 +1414,12 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "LIVINGTRUST",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MANSARD": {
-  "chg_1y": -26.79,
-  "chg_30d": -26.79,
-  "chg_ytd": -25.18,
+  "chg_1y": -15.33,
+  "chg_30d": -1.69,
+  "chg_ytd": -15.33,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 18.0,
@@ -1439,14 +1439,14 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "MANSARD",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MAYBAKER": {
-  "chg_1y": 126.4,
-  "chg_30d": -8.41,
-  "chg_ytd": 112.11,
+  "chg_1y": 133.16,
+  "chg_30d": 9.93,
+  "chg_ytd": 133.16,
   "high_52w": 52.5,
-  "low_52w": 17.8,
+  "low_52w": 19.0,
   "peers": [
    "FIDSON",
    "MECURE",
@@ -1456,12 +1456,12 @@
   ],
   "sector": "HEALTHCARE",
   "ticker": "MAYBAKER",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MBENEFIT": {
-  "chg_1y": -13.55,
-  "chg_30d": -4.96,
-  "chg_ytd": -13.55,
+  "chg_1y": -11.29,
+  "chg_30d": -3.51,
+  "chg_ytd": -11.29,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 5.95,
@@ -1481,14 +1481,14 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "MBENEFIT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MCNICHOLS": {
-  "chg_1y": 30.51,
-  "chg_30d": -15.38,
-  "chg_ytd": 17.74,
+  "chg_1y": 58.33,
+  "chg_30d": 21.79,
+  "chg_ytd": 45.26,
   "high_52w": 9.6,
-  "low_52w": 2.72,
+  "low_52w": 3.0,
   "peers": [
    "BUAFOODS",
    "NESTLE",
@@ -1498,10 +1498,10 @@
   ],
   "sector": "CONSUMER GOODS",
   "ticker": "MCNICHOLS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MECURE": {
-  "chg_1y": -6.8,
+  "chg_1y": -13.8,
   "chg_30d": 0.0,
   "chg_ytd": -13.8,
   "high_52w": 104.0,
@@ -1515,10 +1515,10 @@
   ],
   "sector": "HEALTHCARE",
   "ticker": "MECURE",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MEYER": {
-  "chg_1y": 20.61,
+  "chg_1y": 33.9,
   "chg_30d": 9.34,
   "chg_ytd": 22.01,
   "high_52w": 23.9,
@@ -1532,7 +1532,7 @@
   ],
   "sector": "INDUSTRIAL GOODS",
   "ticker": "MEYER",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MOFIREIF": {
   "chg_1y": 0.0,
@@ -1549,14 +1549,14 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "MOFIREIF",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MORISON": {
-  "chg_1y": 100.43,
-  "chg_30d": -9.62,
-  "chg_ytd": 82.52,
+  "chg_1y": 100.0,
+  "chg_30d": -0.96,
+  "chg_ytd": 100.0,
   "high_52w": 13.27,
-  "low_52w": 4.69,
+  "low_52w": 5.15,
   "peers": [
    "FIDSON",
    "MECURE",
@@ -1566,16 +1566,16 @@
   ],
   "sector": "HEALTHCARE",
   "ticker": "MORISON",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MTNN": {
-  "chg_1y": 39.93,
-  "chg_30d": -11.11,
-  "chg_ytd": 45.6,
+  "chg_1y": 53.88,
+  "chg_30d": -2.07,
+  "chg_ytd": 52.64,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 915.0,
-  "low_52w": 503.0,
+  "low_52w": 506.9,
   "peers": [
    "AIRTELAFRI",
    "ETRANZACT",
@@ -1591,7 +1591,7 @@
   },
   "sector": "ICT",
   "ticker": "MTNN",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MULTITREX": {
   "chg_1y": 119.44,
@@ -1608,10 +1608,10 @@
   ],
   "sector": "CONSUMER GOODS",
   "ticker": "MULTITREX",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "MULTIVERSE": {
-  "chg_1y": 13.17,
+  "chg_1y": 3.0,
   "chg_30d": -20.52,
   "chg_ytd": 3.0,
   "high_52w": 28.25,
@@ -1623,12 +1623,12 @@
   ],
   "sector": "NATURAL RESOURCES",
   "ticker": "MULTIVERSE",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NAHCO": {
-  "chg_1y": 17.9,
-  "chg_30d": -10.97,
-  "chg_ytd": 19.54,
+  "chg_1y": 29.44,
+  "chg_30d": 7.87,
+  "chg_ytd": 29.44,
   "high_52w": 258.0,
   "low_52w": 108.0,
   "peers": [
@@ -1640,16 +1640,16 @@
   ],
   "sector": "SERVICES",
   "ticker": "NAHCO",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NASCON": {
-  "chg_1y": 42.34,
-  "chg_30d": -5.39,
-  "chg_ytd": 46.98,
+  "chg_1y": 47.91,
+  "chg_30d": 0.0,
+  "chg_ytd": 47.91,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 222.0,
-  "low_52w": 105.0,
+  "low_52w": 107.5,
   "peers": [
    "BUAFOODS",
    "NESTLE",
@@ -1665,12 +1665,12 @@
   },
   "sector": "CONSUMER GOODS",
   "ticker": "NASCON",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NB": {
-  "chg_1y": -16.98,
-  "chg_30d": -5.71,
-  "chg_ytd": -12.35,
+  "chg_1y": -10.36,
+  "chg_30d": -8.47,
+  "chg_ytd": -10.36,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 103.0,
@@ -1690,7 +1690,7 @@
   },
   "sector": "CONSUMER GOODS",
   "ticker": "NB",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NCR": {
   "chg_1y": 121.73,
@@ -1707,12 +1707,12 @@
   ],
   "sector": "ICT",
   "ticker": "NCR",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NEIMETH": {
-  "chg_1y": 13.01,
-  "chg_30d": -1.42,
-  "chg_ytd": 19.83,
+  "chg_1y": 16.41,
+  "chg_30d": 7.97,
+  "chg_ytd": 28.45,
   "high_52w": 16.15,
   "low_52w": 5.75,
   "peers": [
@@ -1724,14 +1724,14 @@
   ],
   "sector": "HEALTHCARE",
   "ticker": "NEIMETH",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NEM": {
-  "chg_1y": 10.67,
+  "chg_1y": 4.87,
   "chg_30d": 0.0,
   "chg_ytd": 4.48,
   "high_52w": 36.0,
-  "low_52w": 23.7,
+  "low_52w": 25.5,
   "peers": [
    "FIRSTHOLDCO",
    "ZENITHBANK",
@@ -1741,7 +1741,7 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "NEM",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NESTLE": {
   "chg_1y": 35.34,
@@ -1766,14 +1766,14 @@
   },
   "sector": "CONSUMER GOODS",
   "ticker": "NESTLE",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NGXGROUP": {
-  "chg_1y": 166.25,
-  "chg_30d": 0.59,
-  "chg_ytd": 142.86,
+  "chg_1y": 171.43,
+  "chg_30d": -3.23,
+  "chg_ytd": 152.43,
   "high_52w": 196.9,
-  "low_52w": 63.85,
+  "low_52w": 65.1,
   "peers": [
    "FIRSTHOLDCO",
    "ZENITHBANK",
@@ -1783,7 +1783,7 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "NGXGROUP",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NIDF": {
   "chg_1y": 37.39,
@@ -1800,7 +1800,7 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "NIDF",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NNFM": {
   "chg_1y": -5.81,
@@ -1817,11 +1817,11 @@
   ],
   "sector": "CONSUMER GOODS",
   "ticker": "NNFM",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NPFMCRFBK": {
-  "chg_1y": 20.0,
-  "chg_30d": -7.22,
+  "chg_1y": 17.49,
+  "chg_30d": 2.27,
   "chg_ytd": 21.29,
   "high_52w": 8.0,
   "low_52w": 3.55,
@@ -1834,7 +1834,7 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "NPFMCRFBK",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NREIT": {
   "chg_1y": null,
@@ -1851,11 +1851,11 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "NREIT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "NSLTECH": {
-  "chg_1y": -30.77,
-  "chg_30d": -11.48,
+  "chg_1y": -28.0,
+  "chg_30d": -15.62,
   "chg_ytd": -28.95,
   "high_52w": 1.8,
   "low_52w": 0.53,
@@ -1868,12 +1868,12 @@
   ],
   "sector": "SERVICES",
   "ticker": "NSLTECH",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "OANDO": {
-  "chg_1y": 25.79,
-  "chg_30d": 38.55,
-  "chg_ytd": 18.91,
+  "chg_1y": 39.88,
+  "chg_30d": 27.59,
+  "chg_ytd": 39.18,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 56.8,
@@ -1893,10 +1893,10 @@
   },
   "sector": "OIL AND GAS",
   "ticker": "OANDO",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "OKOMUOIL": {
-  "chg_1y": -7.72,
+  "chg_1y": -6.54,
   "chg_30d": -10.0,
   "chg_ytd": -6.54,
   "consensus": "BUY",
@@ -1918,14 +1918,14 @@
   },
   "sector": "AGRICULTURE",
   "ticker": "OKOMUOIL",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "OMATEK": {
-  "chg_1y": 13.64,
-  "chg_30d": -13.79,
-  "chg_ytd": 10.62,
+  "chg_1y": 10.53,
+  "chg_30d": -13.1,
+  "chg_ytd": 11.5,
   "high_52w": 3.5,
-  "low_52w": 1.05,
+  "low_52w": 1.13,
   "peers": [
    "AIRTELAFRI",
    "MTNN",
@@ -1935,7 +1935,7 @@
   ],
   "sector": "ICT",
   "ticker": "OMATEK",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "PREMPAINTS": {
   "chg_1y": 204.0,
@@ -1952,7 +1952,7 @@
   ],
   "sector": "INDUSTRIAL GOODS",
   "ticker": "PREMPAINTS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "PRESCO": {
   "chg_1y": 11.77,
@@ -1977,12 +1977,12 @@
   },
   "sector": "AGRICULTURE",
   "ticker": "PRESCO",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "PRESTIGE": {
-  "chg_1y": -20.0,
-  "chg_30d": -9.09,
-  "chg_ytd": -24.05,
+  "chg_1y": -12.18,
+  "chg_30d": -0.72,
+  "chg_ytd": -13.29,
   "high_52w": 2.1,
   "low_52w": 1.18,
   "peers": [
@@ -1994,11 +1994,11 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "PRESTIGE",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "PZ": {
-  "chg_1y": 27.66,
-  "chg_30d": -7.41,
+  "chg_1y": 33.04,
+  "chg_30d": -4.0,
   "chg_ytd": 35.29,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
@@ -2019,12 +2019,12 @@
   },
   "sector": "CONSUMER GOODS",
   "ticker": "PZ",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "REDSTAREX": {
-  "chg_1y": 21.26,
-  "chg_30d": -6.64,
-  "chg_ytd": 21.26,
+  "chg_1y": 9.2,
+  "chg_30d": -16.3,
+  "chg_ytd": 9.2,
   "high_52w": 34.95,
   "low_52w": 8.7,
   "peers": [
@@ -2036,12 +2036,12 @@
   ],
   "sector": "SERVICES",
   "ticker": "REDSTAREX",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "REGALINS": {
-  "chg_1y": -30.3,
-  "chg_30d": -9.21,
-  "chg_ytd": -36.11,
+  "chg_1y": -32.38,
+  "chg_30d": -1.39,
+  "chg_ytd": -34.26,
   "high_52w": 1.33,
   "low_52w": 0.6,
   "peers": [
@@ -2053,12 +2053,12 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "REGALINS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ROYALEX": {
-  "chg_1y": -51.03,
-  "chg_30d": 3.26,
-  "chg_ytd": -48.92,
+  "chg_1y": -42.35,
+  "chg_30d": -1.01,
+  "chg_ytd": -47.31,
   "high_52w": 2.59,
   "low_52w": 0.83,
   "peers": [
@@ -2070,14 +2070,14 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "ROYALEX",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "RTBRISCOE": {
-  "chg_1y": 138.81,
-  "chg_30d": 5.26,
-  "chg_ytd": 128.57,
+  "chg_1y": 145.71,
+  "chg_30d": 14.67,
+  "chg_ytd": 145.71,
   "high_52w": 19.16,
-  "low_52w": 3.15,
+  "low_52w": 3.49,
   "peers": [
    "TRANSCOHOT",
    "NAHCO",
@@ -2087,7 +2087,7 @@
   ],
   "sector": "SERVICES",
   "ticker": "RTBRISCOE",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "SCOA": {
   "chg_1y": 319.01,
@@ -2104,7 +2104,7 @@
   ],
   "sector": "CONGLOMERATES",
   "ticker": "SCOA",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "SEPLAT": {
   "chg_1y": 174.03,
@@ -2129,7 +2129,7 @@
   },
   "sector": "OIL AND GAS",
   "ticker": "SEPLAT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "SFSREIT": {
   "chg_1y": 0.0,
@@ -2146,7 +2146,7 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "SFSREIT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "SKYAVN": {
   "chg_1y": 93.56,
@@ -2163,13 +2163,13 @@
   ],
   "sector": "SERVICES",
   "ticker": "SKYAVN",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "SOVRENINS": {
-  "chg_1y": -49.25,
-  "chg_30d": -21.09,
-  "chg_ytd": -47.12,
-  "high_52w": 4.18,
+  "chg_1y": -30.89,
+  "chg_30d": 19.46,
+  "chg_ytd": -30.89,
+  "high_52w": 3.92,
   "low_52w": 1.6,
   "peers": [
    "FIRSTHOLDCO",
@@ -2180,16 +2180,16 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "SOVRENINS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "STANBIC": {
-  "chg_1y": 67.02,
+  "chg_1y": 65.63,
   "chg_30d": -3.64,
   "chg_ytd": 59.0,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 188.55,
-  "low_52w": 95.2,
+  "low_52w": 96.0,
   "peers": [
    "FIRSTHOLDCO",
    "ZENITHBANK",
@@ -2205,12 +2205,12 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "STANBIC",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "STERLINGNG": {
-  "chg_1y": 858.9,
-  "chg_30d": -6.67,
-  "chg_ytd": 892.91,
+  "chg_1y": 927.86,
+  "chg_30d": -3.94,
+  "chg_ytd": 920.57,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 77.0,
@@ -2230,12 +2230,12 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "STERLINGNG",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "SUNUASSUR": {
-  "chg_1y": -51.64,
-  "chg_30d": -9.75,
-  "chg_ytd": -54.55,
+  "chg_1y": -44.55,
+  "chg_30d": 0.33,
+  "chg_ytd": -44.55,
   "high_52w": 5.5,
   "low_52w": 2.5,
   "peers": [
@@ -2247,12 +2247,12 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "SUNUASSUR",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "TANTALIZER": {
-  "chg_1y": 18.22,
-  "chg_30d": -15.28,
-  "chg_ytd": 22.0,
+  "chg_1y": 18.66,
+  "chg_30d": -8.88,
+  "chg_ytd": 27.2,
   "high_52w": 6.25,
   "low_52w": 2.42,
   "peers": [
@@ -2264,14 +2264,14 @@
   ],
   "sector": "SERVICES",
   "ticker": "TANTALIZER",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "TIP": {
-  "chg_1y": 90.44,
-  "chg_30d": -5.16,
-  "chg_ytd": 79.7,
+  "chg_1y": 102.31,
+  "chg_30d": 9.58,
+  "chg_ytd": 97.74,
   "high_52w": 42.3,
-  "low_52w": 12.5,
+  "low_52w": 12.95,
   "peers": [
    "TRANSCOHOT",
    "NAHCO",
@@ -2281,7 +2281,7 @@
   ],
   "sector": "SERVICES",
   "ticker": "TIP",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "TOTAL": {
   "chg_1y": -19.0,
@@ -2306,16 +2306,16 @@
   },
   "sector": "OIL AND GAS",
   "ticker": "TOTAL",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "TRANSCOHOT": {
-  "chg_1y": 105.33,
-  "chg_30d": 9.98,
-  "chg_ytd": 86.95,
+  "chg_1y": 105.62,
+  "chg_30d": 20.96,
+  "chg_ytd": 105.62,
   "consensus": "SELL",
   "consensus_week": "21 Dec 2026",
-  "high_52w": 319.5,
-  "low_52w": 155.6,
+  "high_52w": 351.4,
+  "low_52w": 170.9,
   "peers": [
    "NAHCO",
    "SKYAVN",
@@ -2331,12 +2331,12 @@
   },
   "sector": "SERVICES",
   "ticker": "TRANSCOHOT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "TRANSCORP": {
-  "chg_1y": -24.51,
-  "chg_30d": 2.82,
-  "chg_ytd": -31.83,
+  "chg_1y": -24.94,
+  "chg_30d": 6.03,
+  "chg_ytd": -26.43,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 55.05,
@@ -2356,12 +2356,12 @@
   },
   "sector": "CONGLOMERATES",
   "ticker": "TRANSCORP",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "TRANSEXPR": {
-  "chg_1y": -0.93,
-  "chg_30d": -13.06,
-  "chg_ytd": -0.93,
+  "chg_1y": 5.58,
+  "chg_30d": -11.33,
+  "chg_ytd": 5.58,
   "high_52w": 8.71,
   "low_52w": 2.07,
   "peers": [
@@ -2373,7 +2373,7 @@
   ],
   "sector": "SERVICES",
   "ticker": "TRANSEXPR",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "TRANSPOWER": {
   "chg_1y": -24.43,
@@ -2394,11 +2394,11 @@
   },
   "sector": "UTILITIES",
   "ticker": "TRANSPOWER",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "TRIPPLEG": {
   "chg_1y": -41.18,
-  "chg_30d": 7.88,
+  "chg_30d": 8.33,
   "chg_ytd": -41.18,
   "high_52w": 7.7,
   "low_52w": 2.3,
@@ -2411,16 +2411,16 @@
   ],
   "sector": "INDUSTRIAL GOODS",
   "ticker": "TRIPPLEG",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "UACN": {
-  "chg_1y": 108.32,
-  "chg_30d": 4.46,
-  "chg_ytd": 100.88,
+  "chg_1y": 101.1,
+  "chg_30d": 12.96,
+  "chg_ytd": 101.1,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 203.95,
-  "low_52w": 87.75,
+  "low_52w": 90.0,
   "peers": [
    "CUSTODIAN",
    "TRANSCORP",
@@ -2436,12 +2436,12 @@
   },
   "sector": "CONGLOMERATES",
   "ticker": "UACN",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "UBA": {
-  "chg_1y": -5.64,
-  "chg_30d": -3.79,
-  "chg_ytd": -11.64,
+  "chg_1y": 0.37,
+  "chg_30d": 5.13,
+  "chg_ytd": -1.56,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 55.2,
@@ -2461,12 +2461,12 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "UBA",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "UCAP": {
-  "chg_1y": -9.14,
-  "chg_30d": 2.5,
-  "chg_ytd": -12.3,
+  "chg_1y": -2.45,
+  "chg_30d": 9.12,
+  "chg_ytd": -4.01,
   "high_52w": 21.5,
   "low_52w": 15.0,
   "peers": [
@@ -2478,7 +2478,7 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "UCAP",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "UHREIT": {
   "chg_1y": null,
@@ -2495,12 +2495,12 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "UHREIT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "UNILEVER": {
-  "chg_1y": 56.94,
-  "chg_30d": 0.71,
-  "chg_ytd": 56.94,
+  "chg_1y": 88.89,
+  "chg_30d": 34.65,
+  "chg_ytd": 88.89,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
   "high_52w": 172.0,
@@ -2520,12 +2520,12 @@
   },
   "sector": "CONSUMER GOODS",
   "ticker": "UNILEVER",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "UNIONDICON": {
-  "chg_1y": 239.29,
-  "chg_30d": 0.0,
-  "chg_ytd": 244.2,
+  "chg_1y": 239.68,
+  "chg_30d": -9.89,
+  "chg_ytd": 210.14,
   "high_52w": 23.75,
   "low_52w": 6.3,
   "peers": [
@@ -2537,10 +2537,10 @@
   ],
   "sector": "CONSUMER GOODS",
   "ticker": "UNIONDICON",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "UNIVINSURE": {
-  "chg_1y": -33.62,
+  "chg_1y": -34.19,
   "chg_30d": 0.0,
   "chg_ytd": -36.36,
   "high_52w": 1.74,
@@ -2554,12 +2554,12 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "UNIVINSURE",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "UPDC": {
-  "chg_1y": -33.98,
-  "chg_30d": -8.11,
-  "chg_ytd": -30.61,
+  "chg_1y": -28.57,
+  "chg_30d": -1.41,
+  "chg_ytd": -28.57,
   "high_52w": 6.5,
   "low_52w": 3.1,
   "peers": [
@@ -2571,12 +2571,12 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "UPDC",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "UPDCREIT": {
-  "chg_1y": 164.49,
-  "chg_30d": -7.59,
-  "chg_ytd": 164.49,
+  "chg_1y": 168.12,
+  "chg_30d": -2.63,
+  "chg_ytd": 168.12,
   "high_52w": 26.95,
   "low_52w": 6.75,
   "peers": [
@@ -2588,12 +2588,12 @@
   ],
   "sector": "CONSTRUCTION/REAL ESTATE",
   "ticker": "UPDCREIT",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "UPL": {
-  "chg_1y": -27.5,
-  "chg_30d": -9.38,
-  "chg_ytd": -27.5,
+  "chg_1y": -18.33,
+  "chg_30d": 2.08,
+  "chg_ytd": -18.33,
   "high_52w": 6.6,
   "low_52w": 4.0,
   "peers": [
@@ -2605,12 +2605,12 @@
   ],
   "sector": "SERVICES",
   "ticker": "UPL",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "VERITASKAP": {
-  "chg_1y": -41.14,
-  "chg_30d": -4.63,
-  "chg_ytd": -39.77,
+  "chg_1y": -37.89,
+  "chg_30d": -5.66,
+  "chg_ytd": -41.52,
   "high_52w": 2.64,
   "low_52w": 0.86,
   "peers": [
@@ -2622,23 +2622,23 @@
   ],
   "sector": "FINANCIAL SERVICES",
   "ticker": "VERITASKAP",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "VFDGROUP": {
-  "chg_1y": 8.49,
-  "chg_30d": -1.29,
-  "chg_ytd": 4.55,
+  "chg_1y": 12.68,
+  "chg_30d": 9.09,
+  "chg_ytd": 9.09,
   "high_52w": 15.0,
   "low_52w": 9.5,
   "peers": [],
   "sector": "INVESTMENT",
   "ticker": "VFDGROUP",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "VITAFOAM": {
-  "chg_1y": 42.71,
-  "chg_30d": -3.71,
-  "chg_ytd": 46.74,
+  "chg_1y": 41.2,
+  "chg_30d": 4.28,
+  "chg_ytd": 45.65,
   "high_52w": 210.0,
   "low_52w": 92.0,
   "peers": [
@@ -2650,7 +2650,7 @@
   ],
   "sector": "CONSUMER GOODS",
   "ticker": "VITAFOAM",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "WAPIC": {
   "chg_1y": null,
@@ -2659,16 +2659,16 @@
   "peers": [],
   "sector": null,
   "ticker": "WAPIC",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "WEMABANK": {
-  "chg_1y": 82.98,
-  "chg_30d": 5.91,
-  "chg_ytd": 71.32,
+  "chg_1y": 85.22,
+  "chg_30d": 13.94,
+  "chg_ytd": 84.31,
   "consensus": "HOLD",
   "consensus_week": "21 Dec 2026",
-  "high_52w": 36.0,
-  "low_52w": 18.6,
+  "high_52w": 38.4,
+  "low_52w": 19.1,
   "peers": [
    "FIRSTHOLDCO",
    "ZENITHBANK",
@@ -2684,12 +2684,12 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "WEMABANK",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ZENITHBANK": {
-  "chg_1y": 63.49,
-  "chg_30d": -6.79,
-  "chg_ytd": 66.67,
+  "chg_1y": 71.84,
+  "chg_30d": -0.64,
+  "chg_ytd": 74.76,
   "consensus": "BUY",
   "consensus_week": "21 Dec 2026",
   "high_52w": 136.9,
@@ -2709,11 +2709,11 @@
   },
   "sector": "FINANCIAL SERVICES",
   "ticker": "ZENITHBANK",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  },
  "ZICHIS": {
   "chg_1y": null,
-  "chg_30d": -12.81,
+  "chg_30d": -6.91,
   "chg_ytd": null,
   "high_52w": 42.5,
   "low_52w": 1.99,
@@ -2726,6 +2726,6 @@
   ],
   "sector": "AGRICULTURE",
   "ticker": "ZICHIS",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
  }
 }

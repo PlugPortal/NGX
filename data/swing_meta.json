@@ -1,9 +1,13 @@
 {
- "run_at": "2026-12-30T00:34:15",
+ "run_at": "2026-12-31T00:30:23",
  "candidates": [
   "SEPLAT",
+  "NGXGROUP",
   "HBMNG",
-  "DANGCEM"
+  "DANGCEM",
+  "CONHALLPLC",
+  "WEMABANK",
+  "HONYFLOUR"
  ],
  "criteria": {
   "min_price": 2.0,
@@ -20,56 +24,56 @@
  },
  "sector_ranking": [
   {
+   "sector": "INVESTMENT",
+   "avg_30d": 9.09
+  },
+  {
+   "sector": "FINANCIAL SERVICES",
+   "avg_30d": 2.96
+  },
+  {
+   "sector": "HEALTHCARE",
+   "avg_30d": 2.82
+  },
+  {
    "sector": "OIL AND GAS",
-   "avg_30d": 1.22
+   "avg_30d": 2.0
+  },
+  {
+   "sector": "INDUSTRIAL GOODS",
+   "avg_30d": 1.62
+  },
+  {
+   "sector": "CONSUMER GOODS",
+   "avg_30d": 1.61
+  },
+  {
+   "sector": "CONGLOMERATES",
+   "avg_30d": 0.68
+  },
+  {
+   "sector": "SERVICES",
+   "avg_30d": 0.31
   },
   {
    "sector": "UTILITIES",
    "avg_30d": 0.0
   },
   {
-   "sector": "INVESTMENT",
-   "avg_30d": -1.29
-  },
-  {
-   "sector": "CONGLOMERATES",
-   "avg_30d": -2.04
-  },
-  {
-   "sector": "INDUSTRIAL GOODS",
-   "avg_30d": -2.35
+   "sector": "ICT",
+   "avg_30d": -0.45
   },
   {
    "sector": "CONSTRUCTION/REAL ESTATE",
-   "avg_30d": -3.24
-  },
-  {
-   "sector": "FINANCIAL SERVICES",
-   "avg_30d": -3.33
-  },
-  {
-   "sector": "ICT",
-   "avg_30d": -3.88
-  },
-  {
-   "sector": "CONSUMER GOODS",
-   "avg_30d": -4.82
-  },
-  {
-   "sector": "SERVICES",
-   "avg_30d": -5.28
-  },
-  {
-   "sector": "HEALTHCARE",
-   "avg_30d": -5.38
-  },
-  {
-   "sector": "NATURAL RESOURCES",
-   "avg_30d": -5.65
+   "avg_30d": -1.77
   },
   {
    "sector": "AGRICULTURE",
-   "avg_30d": -11.19
+   "avg_30d": -6.35
+  },
+  {
+   "sector": "NATURAL RESOURCES",
+   "avg_30d": -8.79
   }
  ]
 }
