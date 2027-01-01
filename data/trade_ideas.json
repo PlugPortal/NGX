@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:26:44+01:00",
+ "generated": "2027-01-01T01:27:36+01:00",
  "ideas": [
   {
    "facts": {
@@ -42,8 +42,8 @@
      "price": 15918.6,
      "range_position_pct": 94.66,
      "rs_rank": 95.0,
-     "volume_vs_avg": 0.26,
-     "vs_20d_avg_pct": -0.91
+     "volume_vs_avg": 0.93,
+     "vs_20d_avg_pct": -0.4
     },
     "risk_per_trade_pct": 1,
     "setup": "Breakout watch",
@@ -55,7 +55,410 @@
    },
    "sector": "OIL AND GAS",
    "ticker": "SEPLAT"
+  },
+  {
+   "facts": {
+    "capital_raises_90d": [],
+    "director_dealings_90d": [
+     {
+      "date": "2026-10-16",
+      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/236_Mr._Sehinde_Adenagbe_-_Share_Dealing_Notification.pdf",
+      "price": 168.9,
+      "shares": 40000,
+      "side": "BUY"
+     }
+    ],
+    "eps_basis": "no comparable periods",
+    "eps_growth_pct": null,
+    "last_results": {
+     "date": "2026-10-23",
+     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48151_NIGERIAN_EXCHANGE_GROUP_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+     "summary": "• September 2026 Ytd | Unaudited\n• Revenue: ₦27.26bn | PAT: ₦14.69bn | Equity: ₦61.07bn | Assets: ₦79.11bn\n• Shareholders approved a 1-for-3 bonus share issue on 29 April 2026, increasing share capital by ₦367.4m via retained earnings.",
+     "title": "NIGERIAN EXCHANGE GROUP PLC- QUARTER 3 - FINANCIAL STATEMENT FOR 2026"
+    },
+    "meetings_90d": [],
+    "sales_basis": "no comparable periods",
+    "sales_growth_pct": null
+   },
+   "name": "Nigerian Exchange Group Plc",
+   "passed": 9,
+   "plan": {
+    "entry": 176.7,
+    "entry_low": 171.4,
+    "entry_text": "Entry zone ₦171.40 – ₦176.70",
+    "notes": [],
+    "price_action": {
+     "below_52w_high_pct": 10.26,
+     "chg_1d": 0.0,
+     "chg_1y": 171.43,
+     "chg_30d": -3.23,
+     "chg_7d": -0.45,
+     "chg_ytd": 152.43,
+     "high_52w": 196.9,
+     "low_52w": 65.1,
+     "price": 176.7,
+     "range_position_pct": 84.67,
+     "rs_rank": 93.57,
+     "volume_vs_avg": 0.18,
+     "vs_20d_avg_pct": 4.32
+    },
+    "risk_per_trade_pct": 1,
+    "setup": "Pullback in uptrend",
+    "shares_per_1m_capital": 707,
+    "stop": 162.56,
+    "stop_pct": 8,
+    "target_2r": 204.97,
+    "target_3r": 219.11
+   },
+   "sector": "FINANCIAL SERVICES",
+   "ticker": "NGXGROUP"
+  },
+  {
+   "facts": {
+    "capital_raises_90d": [],
+    "director_dealings_90d": [
+     {
+      "date": "2026-11-30",
+      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/195_Notice_of_Share_Dealing_Mr._Gbenga_Oyebode_MFR.pdf",
+      "price": 342.47,
+      "shares": 1894297,
+      "side": "BUY"
+     }
+    ],
+    "eps_basis": "no comparable periods",
+    "eps_growth_pct": null,
+    "last_results": {
+     "date": "2026-10-29",
+     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48223_HBM_NIGERIA_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+     "summary": "• 9M 2026 | Unaudited\n• Revenue: ₦928.25bn | PAT: ₦272bn | EPS: 1,689k | Equity: ₦611.61bn | Assets: ₦1,219.04bn\n• Name changed from Lafarge Africa Plc to HBM Nigeria Plc on 6th May 2026.",
+     "title": "HBM NIGERIA PLC- QUARTER 3 - FINANCIAL STATEMENT FOR 2026"
+    },
+    "meetings_90d": [],
+    "sales_basis": "no comparable periods",
+    "sales_growth_pct": null
+   },
+   "name": "HBM Nigeria Plc",
+   "passed": 9,
+   "plan": {
+    "entry": 363.7,
+    "entry_low": 352.79,
+    "entry_text": "Entry zone ₦352.79 – ₦363.70",
+    "notes": [],
+    "price_action": {
+     "below_52w_high_pct": 6.72,
+     "chg_1d": 5.42,
+     "chg_1y": 153.68,
+     "chg_30d": 1.47,
+     "chg_7d": 12.74,
+     "chg_ytd": 156.51,
+     "high_52w": 389.9,
+     "low_52w": 134.0,
+     "price": 363.7,
+     "range_position_pct": 89.76,
+     "rs_rank": 92.86,
+     "volume_vs_avg": 0.55,
+     "vs_20d_avg_pct": 10.17
+    },
+    "risk_per_trade_pct": 1,
+    "setup": "Pullback in uptrend",
+    "shares_per_1m_capital": 343,
+    "stop": 334.6,
+    "stop_pct": 8,
+    "target_2r": 421.89,
+    "target_3r": 450.99
+   },
+   "sector": "INDUSTRIAL GOODS",
+   "ticker": "HBMNG"
+  },
+  {
+   "facts": {
+    "capital_raises_90d": [],
+    "director_dealings_90d": [
+     {
+      "date": "2026-12-23",
+      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/50_Notification_of_Insider_Dealing_-_DEVAKUMAR_VICTOR_GNANADOSS_EDWIN_-_NGX_approved.pdf",
+      "price": 1071.0,
+      "shares": 1000000,
+      "side": "BUY"
+     }
+    ],
+    "eps_basis": "no comparable periods",
+    "eps_growth_pct": null,
+    "last_results": {
+     "date": "2026-10-27",
+     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48191_DANGOTE_CEMENT_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+     "summary": "",
+     "title": "DANGOTE CEMENT PLC- QUARTER 3 - FINANCIAL STATEMENT FOR 2026"
+    },
+    "meetings_90d": [
+     {
+      "date": "2026-12-30",
+      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48564_DANGOTE_CEMENT_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+      "title": "DANGOTE CEMENT PLC- NOTICES OF BOARD MEETING (BM) - NOTICE"
+     },
+     {
+      "date": "2026-11-10",
+      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48385_DANGOTE_CEMENT_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_BOARD_RESOLUTION_BOARD_MEETING_(BM)_NOVEMBER_2026.pdf",
+      "title": "DANGOTE CEMENT PLC- NOTICES OF BOARD MEETING (BM) - BOARD RESOLUTION"
+     },
+     {
+      "date": "2026-10-28",
+      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48190_DANGOTE_CEMENT_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_BOARD_RESOLUTION_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
+      "title": "DANGOTE CEMENT PLC- NOTICES OF BOARD MEETING (BM) - BOARD RESOLUTION"
+     }
+    ],
+    "sales_basis": "no comparable periods",
+    "sales_growth_pct": null
+   },
+   "name": "Dangote Cement Plc",
+   "passed": 9,
+   "plan": {
+    "entry": 1309.7,
+    "entry_low": 1270.41,
+    "entry_text": "Entry zone ₦1,270.41 – ₦1,309.70",
+    "notes": [],
+    "price_action": {
+     "below_52w_high_pct": 12.1,
+     "chg_1d": 0.0,
+     "chg_1y": 115.06,
+     "chg_30d": -1.01,
+     "chg_7d": 0.0,
+     "chg_ytd": 115.06,
+     "high_52w": 1490.0,
+     "low_52w": 609.0,
+     "price": 1309.7,
+     "range_position_pct": 79.53,
+     "rs_rank": 88.57,
+     "volume_vs_avg": 2.02,
+     "vs_20d_avg_pct": 4.48
+    },
+    "risk_per_trade_pct": 1,
+    "setup": "Pullback in uptrend",
+    "shares_per_1m_capital": 95,
+    "stop": 1204.92,
+    "stop_pct": 8,
+    "target_2r": 1519.25,
+    "target_3r": 1624.03
+   },
+   "sector": "INDUSTRIAL GOODS",
+   "ticker": "DANGCEM"
+  },
+  {
+   "facts": {
+    "capital_raises_90d": [],
+    "director_dealings_90d": [],
+    "eps_basis": "no comparable periods",
+    "eps_growth_pct": null,
+    "last_results": {
+     "date": "2026-10-23",
+     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48139_UNILEVER_NIGERIA_PLC.-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+     "summary": "• Q3 2026 (Three months ended 30 September 2026) | Unaudited\n• Revenue: ₦64.08bn | PAT: ₦10.80bn | EPS: ₦1.88\n\n• Nine Months Ended 30 September 2026 | Unaudited\n• Revenue: ₦184.01bn | PAT: ₦26.40bn | EPS: ₦4.60 | Equity: ₦103.70bn | Assets: ₦179.39bn\n• Revenue grew to ₦184.01bn for the nine months ended 30 September 2026 compared to ₦155.41bn in the corresponding period of 2025, driven by growth across key product categories led by Foods.",
+     "title": "UNILEVER NIGERIA PLC.- QUARTER 3 - FINANCIAL STATEMENT FOR 2026"
+    },
+    "meetings_90d": [
+     {
+      "date": "2026-12-30",
+      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48563_UNILEVER_NIGERIA_PLC.-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+      "title": "UNILEVER NIGERIA PLC.- NOTICES OF BOARD MEETING (BM) - NOTICE"
+     }
+    ],
+    "sales_basis": "no comparable periods",
+    "sales_growth_pct": null
+   },
+   "name": "Unilever Nigeria Plc",
+   "passed": 9,
+   "plan": {
+    "entry": 146.9,
+    "entry_low": 142.49,
+    "entry_text": "Entry zone ₦142.49 – ₦146.90",
+    "notes": [],
+    "price_action": {
+     "below_52w_high_pct": 14.59,
+     "chg_1d": 8.01,
+     "chg_1y": 88.89,
+     "chg_30d": 34.65,
+     "chg_7d": 18.18,
+     "chg_ytd": 88.89,
+     "high_52w": 172.0,
+     "low_52w": 72.0,
+     "price": 146.9,
+     "range_position_pct": 74.9,
+     "rs_rank": 85.0,
+     "volume_vs_avg": 0.87,
+     "vs_20d_avg_pct": 25.87
+    },
+    "risk_per_trade_pct": 1,
+    "setup": "Pullback in uptrend",
+    "shares_per_1m_capital": 850,
+    "stop": 135.15,
+    "stop_pct": 8,
+    "target_2r": 170.4,
+    "target_3r": 182.16
+   },
+   "sector": "CONSUMER GOODS",
+   "ticker": "UNILEVER"
+  },
+  {
+   "facts": {
+    "capital_raises_90d": [],
+    "director_dealings_90d": [],
+    "eps_basis": "no comparable periods",
+    "eps_growth_pct": null,
+    "last_results": {
+     "date": "2026-10-30",
+     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48333_CONSOLIDATED_HALLMARK_HOLDINGS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+     "summary": "• Period Ended 30 September 2026 | Unaudited\n• Revenue: ₦42.54bn | PAT: ₦36.80bn | EPS: 339.50k | Equity: ₦72.23bn | Assets: ₦111.62bn\n• Net fair value gains on financial assets at fair value through profit or loss surged significantly to ₦27.22bn compared to ₦1.41bn in the prior period.\n\n• Period Ended 30 September 2025 | Unaudited\n• Revenue: ₦31.14bn | PAT: ₦6.10bn | EPS: 56.31k | Equity: ₦42.16bn | Assets: ₦75.94bn\n• Group total liabilities increased to ₦39.39bn, driven by higher income tax liabilities and insurance contract liabilities.",
+     "title": "CONSOLIDATED HALLMARK HOLDINGS PLC- QUARTER 3 - FINANCIAL STATEMENT FOR 2026"
+    },
+    "meetings_90d": [
+     {
+      "date": "2026-10-06",
+      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48042_CONSOLIDATED_HALLMARK_HOLDINGS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
+      "title": "CONSOLIDATED HALLMARK HOLDINGS PLC- NOTICES OF BOARD MEETING (BM) - NOTICE"
+     }
+    ],
+    "sales_basis": "no comparable periods",
+    "sales_growth_pct": null
+   },
+   "name": "Consolidated Hallmark Holdings Plc",
+   "passed": 9,
+   "plan": {
+    "entry": 8.0,
+    "entry_low": 7.76,
+    "entry_text": "Entry zone ₦7.76 – ₦8.00",
+    "notes": [
+     "Thin liquidity (under ₦50m traded a day on average): use limit orders and smaller size."
+    ],
+    "price_action": {
+     "below_52w_high_pct": 11.89,
+     "chg_1d": -0.62,
+     "chg_1y": 85.06,
+     "chg_30d": 15.33,
+     "chg_7d": 15.11,
+     "chg_ytd": 85.48,
+     "high_52w": 9.08,
+     "low_52w": 4.25,
+     "price": 8.0,
+     "range_position_pct": 77.64,
+     "rs_rank": 82.86,
+     "volume_vs_avg": 2.22,
+     "vs_20d_avg_pct": 13.91
+    },
+    "risk_per_trade_pct": 1,
+    "setup": "Pullback in uptrend",
+    "shares_per_1m_capital": 15625,
+    "stop": 7.36,
+    "stop_pct": 8,
+    "target_2r": 9.28,
+    "target_3r": 9.92
+   },
+   "sector": "FINANCIAL SERVICES",
+   "ticker": "CONHALLPLC"
+  },
+  {
+   "facts": {
+    "capital_raises_90d": [],
+    "director_dealings_90d": [],
+    "eps_basis": "no comparable periods",
+    "eps_growth_pct": null,
+    "last_results": {
+     "date": "2026-10-30",
+     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48279_WEMA_BANK_PLC.-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+     "summary": "• 9 Months ended 30 September 2026 | Unaudited\n• Revenue: ₦673.24bn | PAT: ₦219.84bn | EPS: 730.63k | Equity: ₦790.13bn | Assets: ₦7.43tn\n• Interest income grew to ₦543.56bn for the 9-month period, while deposits from customers increased to ₦3.86tn as of 30 September 2026.\n\n• FY 2025 | Unaudited\n• Revenue: ₦660.59bn | PAT: ₦194.46bn | EPS: 712.80k | Equity: ₦620.47bn | Assets: ₦5.07tn\n• Net interest income for the full year 2025 stood at ₦361.01bn against total interest expenses of ₦214.26bn.",
+     "title": "WEMA BANK PLC.- QUARTER 3 - FINANCIAL STATEMENT FOR 2026"
+    },
+    "meetings_90d": [],
+    "sales_basis": "no comparable periods",
+    "sales_growth_pct": null
+   },
+   "name": "Wema Bank Plc",
+   "passed": 9,
+   "plan": {
+    "entry": 36.25,
+    "entry_low": 35.16,
+    "entry_text": "Entry zone ₦35.16 – ₦36.25",
+    "notes": [],
+    "price_action": {
+     "below_52w_high_pct": 5.6,
+     "chg_1d": -3.59,
+     "chg_1y": 85.22,
+     "chg_30d": 13.94,
+     "chg_7d": 3.72,
+     "chg_ytd": 84.31,
+     "high_52w": 38.4,
+     "low_52w": 19.1,
+     "price": 36.25,
+     "range_position_pct": 88.86,
+     "rs_rank": 82.14,
+     "volume_vs_avg": 5.08,
+     "vs_20d_avg_pct": 4.77
+    },
+    "risk_per_trade_pct": 1,
+    "setup": "Pullback in uptrend",
+    "shares_per_1m_capital": 3448,
+    "stop": 33.35,
+    "stop_pct": 8,
+    "target_2r": 42.05,
+    "target_3r": 44.95
+   },
+   "sector": "FINANCIAL SERVICES",
+   "ticker": "WEMABANK"
+  },
+  {
+   "facts": {
+    "capital_raises_90d": [],
+    "director_dealings_90d": [],
+    "eps_basis": "no comparable periods",
+    "eps_growth_pct": null,
+    "last_results": {
+     "date": "2026-10-30",
+     "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48271_HONEYWELL_FLOUR_MILL_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+     "summary": "• Q2 2027 (6 months ended September 30, 2026) | Unaudited\n• Revenue: ₦233.79bn | PAT: ₦22.61bn | EPS: 285.09k | Equity: ₦74.95bn | Assets: ₦294.43bn\n• Group revenue increased by 41% year-on-year to ₦233.79 billion, driven by strong performance across operating segments.\n• Profit before tax surged by 1,115% to ₦31.40 billion, supported by improved gross profit and net finance income.",
+     "title": "HONEYWELL FLOUR MILL PLC- QUARTER 2 - FINANCIAL STATEMENT FOR 2027"
+    },
+    "meetings_90d": [
+     {
+      "date": "2026-10-21",
+      "pdf": "https://doclib.ngxgroup.com/Financial_NewsDocs/48110_HONEYWELL_FLOUR_MILL_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
+      "title": "HONEYWELL FLOUR MILL PLC- NOTICES OF BOARD MEETING (BM) - NOTICE"
+     }
+    ],
+    "sales_basis": "no comparable periods",
+    "sales_growth_pct": null
+   },
+   "name": "Honeywell Flour Mills Plc",
+   "passed": 9,
+   "plan": {
+    "entry": 35.0,
+    "entry_low": 33.95,
+    "entry_text": "Entry zone ₦33.95 – ₦35.00",
+    "notes": [],
+    "price_action": {
+     "below_52w_high_pct": 12.06,
+     "chg_1d": 0.29,
+     "chg_1y": 62.7,
+     "chg_30d": -1.55,
+     "chg_7d": 6.22,
+     "chg_ytd": 59.36,
+     "high_52w": 39.8,
+     "low_52w": 14.0,
+     "price": 35.0,
+     "range_position_pct": 81.4,
+     "rs_rank": 75.71,
+     "volume_vs_avg": 1.17,
+     "vs_20d_avg_pct": 5.08
+    },
+    "risk_per_trade_pct": 1,
+    "setup": "Pullback in uptrend",
+    "shares_per_1m_capital": 3571,
+    "stop": 32.2,
+    "stop_pct": 8,
+    "target_2r": 40.6,
+    "target_3r": 43.4
+   },
+   "sector": "CONSUMER GOODS",
+   "ticker": "HONYFLOUR"
   }
  ],
- "week_of": "2026-12-21"
+ "week_of": "2026-12-28"
 }
