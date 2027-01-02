@@ -1,25 +1,12 @@
 {
- "run_at": "2027-01-01T01:27:32+01:00",
+ "run_at": "2027-01-02T01:40:15+01:00",
  "steps": {
   "disclosures": {
    "backfilled_tickers": 0,
-   "new": 12,
-   "new_ids": [
-    "48599",
-    "48598",
-    "48597",
-    "48596",
-    "48594",
-    "48595",
-    "48593",
-    "48584",
-    "CORNERST|2026-12-31|CORNERSTONE PLC - COMPLETION OF ACQUISITION OF 30.53% STAKE IN AIICO INSURANCE PLC",
-    "48589",
-    "48587",
-    "48588"
-   ],
+   "new": 0,
+   "new_ids": [],
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 581
   },
   "fundamentals": {
@@ -44,7 +31,7 @@
    ],
    "ok": true,
    "rows": 124,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   "fx": {
    "ok": true,
@@ -55,13 +42,13 @@
     "USD/NGN": "₦1381.51"
    },
    "rows": 1,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "market_wrap": {
-   "note": "No market wrap published yet for 2027-01-01",
+   "note": "No market wrap published yet for 2027-01-02",
    "ok": true,
    "rows": 0,
-   "seconds": 0.9
+   "seconds": 0.8
   },
   "prices": {
    "missing": [
@@ -69,7 +56,7 @@
    ],
    "ok": true,
    "rows": 140,
-   "seconds": 1.8
+   "seconds": 1.4
   },
   "profiles": {
    "due": 0,
@@ -84,7 +71,7 @@
    "seconds": 0.0
   },
   "swing_screen": {
-   "candidates": 8,
+   "candidates": 7,
    "ok": true,
    "scored": 141,
    "seconds": 0.1
